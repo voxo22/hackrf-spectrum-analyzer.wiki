@@ -6,9 +6,9 @@
 * [Features](Features)
 ## User interface
 * [Spectrum chart](Spectrum-chart)
+  * [Mouse & keyboard controls](Mouse-keyboard-controls)
 * [Waterfall plot](Waterfall-plot)
   * [Information panel](Information-panel)
-* [Mouse & keyboard controls](Mouse-keyboard-controls)
 * [Control panel](Control-panel)
   * [Main controls](Main-controls)
     * [Frequency selector](Frequency-selector)
