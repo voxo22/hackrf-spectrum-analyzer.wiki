@@ -1,7 +1,5 @@
-[Start here](Home)
+[HackRF spectrum analyzer](Home)
 
-[**How to collaborate**](How-to-collaborate)  
-[**How to ask questions correctly**](How-to-ask-questions-in-correct-way)  
 ## User manual
 * [First steps](First-steps)
   * [About firmwares](About-firmwares)
