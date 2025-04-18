@@ -1,0 +1,1 @@
+Displays graphs Frequency (MHz) <-> Amplitude (dBm)
