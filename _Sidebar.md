@@ -17,6 +17,10 @@
     * [VIDEO recording button](Video-rec-button)
     * [DATA recording button](Data-rec-button)
   * [SCAN tab](Scan-tab)
+    * [Gain (LNA/VGA) sliders](Gain-parameters)
+    * [RF amp](RF-amp)
+    * [BiasT](BiasT)
+    * [no DC](no-DC)
   * [PARAMETERS tab](Parameters-tab)
   * [WATERFALL tab](Waterfall-tab)
 ## Troubleshooting
