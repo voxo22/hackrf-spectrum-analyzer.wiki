@@ -4,8 +4,8 @@
 * [Basic characteristics](Basic-characteristics)
 * [Usage cautions](Usage-cautions)
 * [Features](Features)
-* [User interface](User-interface)
-  * [Spectrum chart](Spectrum-chart)
+# User interface
+* [Spectrum chart](Spectrum-chart)
   * [Waterfall plot](Waterfall-plot)
   * [Control panel](Control-panel)
     * [Main controls](Main-controls)
