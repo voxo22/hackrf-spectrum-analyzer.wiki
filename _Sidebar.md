@@ -7,10 +7,11 @@
 ## User interface
 * [Spectrum chart](Spectrum-chart)
 * [Waterfall plot](Waterfall-plot)
+* [Mouse controls](Mouse-controls)
 * [Control panel](Control-panel)
   * [Main controls](Main-controls)
     * [Frequency selector](Frequency-selector)
-    * [Arrow <-- --> buttons (tune)](Arrow-buttons-tune)
+    * [Arrow <-- --> buttons](Arrow-buttons)
     * [Frequency presets](Frequency-presets)
     * [HW status line](HW-status-line)
     * [Pause button](Pause-button)
