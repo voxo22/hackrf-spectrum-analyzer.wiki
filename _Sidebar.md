@@ -10,7 +10,7 @@
 * [Control panel](Control-panel)
   * [Main controls](Main-controls)
     * [Frequency selector](Frequency-selector)
-    * [Arrow <-- --> buttons](Arrow-buttons)
+    * [Arrow <-- --> buttons (tune)](Arrow-buttons-tune)
     * [Frequency presets](Frequency-presets)
     * [HW status line](HW-status-line)
     * [Pause button](Pause-button)
