@@ -7,6 +7,7 @@
 ## User interface
 * [Spectrum chart](Spectrum-chart)
 * [Waterfall plot](Waterfall-plot)
+  * [Information panel](Information-panel)
 * [Mouse controls](Mouse-controls)
 * [Control panel](Control-panel)
   * [Main controls](Main-controls)
