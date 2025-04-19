@@ -15,7 +15,7 @@ The MAX HOLD curve shows the maximum values ​​that the PEAK curve has reache
 
 The curves can be shifted within a certain range along the Y axis using the Amplitude offset slider.
 
-All can be displayed simultaneously. The speed of drawing the curves on the screen depends on the total frequency range. Their detail depends on the total number of points (FFT bins), each of which is a representative of a separate sample of the amplitude level at a given frequency.
+All curves can be displayed simultaneously. The speed of drawing the curves on the screen depends on the total frequency range. Their detail depends on the total number of points (FFT bins), each of which is a representative of a separate sample of the amplitude level at a given frequency.
 
 The more points, the more detailed the graph, but at large frequency ranges also less clear. It is ideal to achieve a number of points (FFT bins) that corresponds to the width of the display on your screen. For example, a screen with a resolution of 1280 horizontal points has an ideal display with a number of samples (FFT bins) of 1000 - 1500. Information about the number of FFT bins is displayed in the info window at the bottom right of Waterfall. The total number of FFT bins on the graph is directly dependent on the RBW parameter. By adjusting this parameter, you can influence the detail of the curves.
 
