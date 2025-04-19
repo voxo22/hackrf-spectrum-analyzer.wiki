@@ -1,7 +1,7 @@
 [HackRF spectrum analyzer](Home)
 
 # User manual
-* [Basic characteristics / Requirements](Basic-characteristics-requirements)
+* [Basic characteristics](Basic-characteristics)
 * [Usage cautions](Usage-cautions)
 * [Features](Features)
 ## User interface
