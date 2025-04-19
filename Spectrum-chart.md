@@ -1,9 +1,9 @@
 The spectrum chart shows the relationship between frequency and amplitude of the signal. You can choose from 4 different curves:
 
-REALTIME - white
-PEAK - green
-AVERAGE - yellow
-MAX HOLD - red
+* REALTIME - white
+* PEAK - green
+* AVERAGE - yellow
+* MAX HOLD - red
 
 All can be displayed simultaneously. The speed of drawing the curves on the screen depends on the total frequency range. Their detail depends on the total number of points (FFT bins), each of which is a representative of a separate sample of the amplitude level at a given frequency.
 
