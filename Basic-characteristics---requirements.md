@@ -1,5 +1,7 @@
 * Sweep frequency range: 0 - 7250 MHz
 * Usable dynamic range: approx. 70 dB
+* Full frequency range sweep time (0 -> 7250 MHz): 900 ms
+* Fastest sweep time (up to 20 MHz frequency range): 2.5 ms
 * 5 different chart types: realtime, peak, average, max hold, persistent
 * Resolution bandwidth (RBW) presets: 3, 10, 20, 50, 100, 200, 500, 1000, 2000 kHz
 * Gain (LNA + VGA): 0 - 100 dB, step 2 dB
