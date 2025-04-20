@@ -23,7 +23,7 @@ The **presets.csv** file has the following format (e.g.):
     Wi-Fi 2.4 / Bluetooth;2400;2483;100;0;-1
     SAT TV LNB low;10700;11700;1000;9750;-10
 
-You can set your own preset by simply adding new line between or after other ones. Semicolon is the field delimiter. Specify custom **preset name**, **frequency start**, **frequency end**, **resolution bandwidth** (see [options](https://github.com/voxo22/hackrf-spectrum-analyzer/wiki/Basic-characteristics)), **frequency shift** in case of use up-/down-converter (see [options](https://github.com/voxo22/hackrf-spectrum-analyzer/wiki/Basic-characteristics)) and **amplitude offset** (from -10 to +10 dBm) to maintain idle amplitude e.g. at -100 dBm.
+You can set your own preset by simply adding new line between or after other ones. Semicolon is the field delimiter. Specify custom **preset name**, **frequency start**, **frequency end**, **resolution bandwidth** (see [options](https://github.com/voxo22/hackrf-spectrum-analyzer/wiki/Basic-characteristics)), **frequency shift** in case of use up-/down-converter (see [options](https://github.com/voxo22/hackrf-spectrum-analyzer/wiki/Basic-characteristics)) and **amplitude offset** (in dBm) to maintain idle amplitude line at desired level, e.g. -100 dBm.
 
 ## HW status line
 
@@ -35,4 +35,11 @@ The Pause/Play button stops/starts the spectrum scan. After pressing Pause, the 
 
 ## VIDEO recording button
 
+    Video area
+    Video format
+    Video resolution
+    Video framerate
+
 ## DATA recording button
+
+    Data Log Interval
