@@ -1,1 +1,1 @@
-Here you can set scan parameters
+The control panel allows you to set various parameters of the spectrum analyzer.
