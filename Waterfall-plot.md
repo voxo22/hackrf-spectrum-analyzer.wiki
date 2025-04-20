@@ -1,0 +1,5 @@
+Waterfall plot is used to display a short history of a spectral graph. It is an excellent tool for capturing events that occur only sporadically, for comparative expression of amplitude ratios, but also for easy identification of waveforms and modulation curves. A color scale is used to express the amplitude, which is displayed on the right side of the spectral chart. You can set the color scale parameters (initial amplitude and range) on the Waterfall/REC tab. It is also possible to set the scrolling speed of the waterfall as needed, or stop it completely.
+
+The data for the waterfall is derived from the PEAK curve of the spectral chart. Therefore, if you turn off the PEAK curve from the spectrum, the waterfall stops.
+
+For easier identification of the frequency, a vertical frequency line is displayed when you move the mouse over the waterfall.
