@@ -49,6 +49,14 @@ Warning: even after turning off the recording to GIF, it may take a while before
 
 The DATA button starts/stops recording the PEAK curve parameters to a CSV file. You can adjust record interval on the Waterfall/REC tab (once per minute, once per second, once per fraction of second).
 
+The file has following content (e.g.):
+
+    Timestamp,Total Spectrum Power [dBm],Power Flux Density [µW/m²],Max Amplitude [dBm],Frequency [MHz]
+    2025-04-20 11:19:16,-60.1,12.0,-68.3,951.80
+    2025-04-20 11:19:17,-59.6,14.0,-66.2,951.80
+    2025-04-20 11:19:18,-59.9,13.0,-67.8,951.80
+    2025-04-20 11:19:19,-60.0,13.0,-68.2,951.75
+
 The CSV file is saved into the root dir. Name of the file has the following format:
 
 `# DATA <start_freq>-<stop_freq> MHz <date> <time>.csv`
