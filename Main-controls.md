@@ -57,6 +57,8 @@ The file has following content (e.g.):
     2025-04-20 11:19:18,-59.9,13.0,-67.8,951.80
     2025-04-20 11:19:19,-60.0,13.0,-68.2,951.75
 
+Note: Power Flux Density is based on PEAK curve calculations and Power Calibration (see SCAN tab). Max Amplitude represents the value for the entire displayed spectrum and refers to the next Frequency parameter. All these data is also displayed continuously in the information window.
+
 The CSV file is saved into the root dir. Name of the file has the following format:
 
 `# DATA <start_freq>-<stop_freq> MHz <date> <time>.csv`
