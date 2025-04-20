@@ -10,4 +10,4 @@ The second line displays the total power for the displayed spectrum. It sums up 
 
 The third line displays the current maximum amplitude of the PEAK curve from the entire displayed spectrum and the frequency at which this maximum amplitude is located. This data can also be displayed graphically on the spectral chart by turning on the PEAK MARKER on the control panel.
 
-Note: As all the information is obtained from the PEAK curve, turning off the PEAK curve in control panel also stops refreshing these information.
+Note: As all the information is obtained from the PEAK curve, turning off the PEAK curve in control panel also stops refreshing it.
