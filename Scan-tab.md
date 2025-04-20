@@ -51,6 +51,8 @@ The smaller the RBW you set, the more detailed the graph will be. 3 kHz RBW is s
 
 If you use the mouse to zoom in/out on the graph, the RBW will be automatically set to the optimal value. In this case, set the required RBW value manually.
 
+If you use Frequency presets, it is necessary to enter the desired RBW value for each defined frequency range in the Presets.csv file, to which the spectrum analyzer should be set after starting the scan.
+
 ### Frequency shift
 ### Amplitude offset
 ### Power calibration
