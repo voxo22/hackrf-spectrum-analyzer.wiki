@@ -20,9 +20,26 @@ Spur artifact filtering takes a fraction of a second to load a representative ev
 
 ### Spectrum type
 
-These checkboxes enable and disable individual types of curves on the spectrum chart. Enabling some curves also activates other possible settings on the Parameters tab that are related to them.
+These checkboxes enable and disable individual types of curves on the spectrum chart. Enabling some curves also activates other possible settings on the Parameters tab that are related to them. You can choose from 4 different curves:
 
-Note: Disabling the PEAK curve will stop displaying the information panel in the lower right corner of the waterfall and it will not be possible to enable DATA recording (the DATA button will disappear).
+* REALTIME - white
+* PEAK - green
+* AVERAGE - yellow
+* MAX HOLD - red
+
+The REALTIME curve shows instantaneous samples that were captured by hackRF and since it is a very fast, constantly repeating process even hundreds of times per second, it can be very difficult to read in the case of very short pulses. Therefore, other curves are also available, such as:
+
+The PEAK curve shows instantaneous samples, to which a holding algorithm is applied, which you can set according to your own requirements. The Peak curve can gradually decrease if the same or higher value is not repeated immediately after the peak (maximum) is captured. It is therefore ideal for monitoring the course over time, which everyone can adapt to their own needs. The PEAK curve is the source of statistical calculations, the results of which are in the lower right corner of the Waterfall. By turning off the PEAK curve, this data will no longer be displayed. At the same time, some PEAK curve data is recorded if DATA recording is turned on. Therefore, after turning off the PEAK curve, it is not possible to record DATA to the log.
+
+The AVERAGE curve shows data that is the average of several PEAK curves. The number of iterations can be set in the Params tab. At the same time, the AVERAGE curve can be "moved" along the Y-axis, as in some cases it can undesirably hide below the -100 dBm limit.
+
+The MAX HOLD curve shows the maximum values ​​that the PEAK curve has reached, but these are remembered on the screen.
+
+All curves can be displayed simultaneously.
+
+A special case of display is "PERSISTENT", which expresses the representation of certain frequencies over time. Individual times of representation are color-coded. The longer a signal is present at a certain frequency, the "redder" the coloration. Sporadic signals are dark blue to black.
+
+Note: Disabling the PEAK curve will stop displaying the information panel in the lower right corner of the waterfall.
 
 ### Markers
 ### Resolution bandwidth (RBW)
