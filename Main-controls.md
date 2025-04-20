@@ -31,6 +31,8 @@ The status line shows the current status of the hackRF. If its presence is detec
 
 ## Pause button (⏸ ►)
 
+The Pause/Play button stops/starts the spectrum scan. After pressing Pause, the screen remains frozen with the data from the last scan.
+
 ## VIDEO recording button
 
 ## DATA recording button
