@@ -37,7 +37,7 @@ The **MAX HOLD** curve shows the maximum values ​​that the PEAK curve has re
 
 All curves can be displayed simultaneously.
 
-A special case of display is "PERSISTENT", which expresses the representation of certain frequencies over time. Individual times of representation are color-coded. The longer a signal is present at a certain frequency, the "redder" the coloration. Sporadic signals are dark blue to black.
+A special case of display is "**PERSISTENT**", which expresses the representation of certain frequencies over time. Individual times of representation are color-coded. The longer a signal is present at a certain frequency, the "redder" the coloration. Sporadic signals are dark blue to black.
 
 ### Markers
 ### Resolution bandwidth (RBW)
