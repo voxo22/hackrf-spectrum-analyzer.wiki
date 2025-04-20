@@ -2,7 +2,7 @@ In addition to the frequency selector and the RBW selector, you can also control
 
 # Mouse
 ## Mouse cross
-Moving the mouse cursor over the spectral chart displays a white cross formed by a horizontal amplitude line and a vertical frequency line. The lines have a description at the ends in the units of the given axes. The cross is a practical helper for quickly comparing amplitudes or finding the frequency of specific amplitudes. The detail of the displayed value depends on the total width of the frequency spectrum.
+Moving the mouse cursor over the spectral chart displays a white cross formed by a horizontal amplitude line and a vertical frequency line. The lines have a description at the ends in the units of the given axes. The cross is a practical helper for quickly comparing amplitudes or finding the frequency of specific amplitudes. The detail of the displayed frequency value depends on the total width of the frequency spectrum.
 
 ## Click and drag
 Using the mouse in the spectrum area allows you to make quick cuts of the detail of the currently displayed spectrum. We start by left-clicking on the lower desired frequency, holding and dragging to the right, and then releasing the left button on the upper desired frequency. This way, you can zoom in on the section of the graph that interests you at any time. The spectrum analyzer automatically adjusts the new lower and upper frequency limits and also sets the optimal resolution bandwidth (RBW). You can adjust this later at any time as needed.
