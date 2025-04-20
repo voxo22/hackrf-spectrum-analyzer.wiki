@@ -47,4 +47,8 @@ Warning: even after turning off the recording to GIF, it may take a while before
 
 ## DATA recording button
 
-    Data Log Interval
+The DATA button starts/stops recording the PEAK curve parameters to a CSV file. You can adjust record interval on the Waterfall/REC tab (once per minute, once per second, once per fraction of second).
+
+The CSV file is saved into the root dir. Name of the file has the following format:
+
+`# DATA <start_freq>-<stop_freq> MHz <date> <time>.csv`
