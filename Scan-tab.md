@@ -13,6 +13,11 @@ Warning: the total signal strength at the hackRF input must not exceed +10 dBm, 
 This checkbox turns on antenna power. 3.3V DC will appear on the antenna connector.
 
 ### No DC
+
+Use this checkbox to get rid of spur artifacts in spectrum chart and waterfall. They are usually displayed as amplitudes (infinite vertical lines on waterfall) that do not change over time and do not actually exist in the signal. They do not disappear even after disconnecting the signal or antenna. Usually their position changes with different frequency range settings. They can be various remnants of harmonic signals of the hackRF's internal clock.
+
+Spur artifact filtering takes a fraction of a second to load a representative evaluation sample. If artifacts appear even with the checkbox checked, uncheck it and check it again. This is usually necessary after switching frequency ranges.
+
 ### Spectrum type
 ### Markers
 ### Resolution bandwidth (RBW)
