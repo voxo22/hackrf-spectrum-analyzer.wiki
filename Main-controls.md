@@ -62,3 +62,5 @@ Note: Power Flux Density value is based on PEAK curve calculations and Power Cal
 The CSV file is saved into the root dir. Name of the file has the following format:
 
 `# DATA <start_freq>-<stop_freq> MHz <date> <time>.csv`
+
+Note: As all the information is obtained from the PEAK curve, turning off the PEAK curve in control panel also disables DATA recording feature and DATA button disappears.
