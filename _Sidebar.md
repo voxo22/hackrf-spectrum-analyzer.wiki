@@ -30,7 +30,7 @@
     * [Peak Hold Time](Peak-hold-time)
     * [Persistent Decay Rate](Persistent-decay-rate)
     * [Average Iterations](Average-iterations)
-    * [Average Offset]
+    * Average Offset
     * [Frequency Allocation Bands](Frequency-allocation-bands)
   * [WATERFALL/REC tab](Waterfall-rec-tab)
     * [Waterfall](Waterfall)
