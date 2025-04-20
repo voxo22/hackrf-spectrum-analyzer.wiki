@@ -66,3 +66,9 @@ The Amplitude offset slider shifts the Y axis of the graph of all curves down or
 If you use Frequency presets, it is necessary to enter the desired Amplitude offset value for each defined frequency range in the Presets.csv file, to which the spectrum analyzer should be set after starting the scan. Use 0, if no offset is present.
 
 ### Power calibration
+
+The power calibration slider is used to correct the display of the total power flux density for the displayed spectrum in the information panel in the lower right part of the waterfall and also in the DATA record, if used. The individual powers in dBm are summed for each FFT interval. The power flux density is calculated from the summed power, which allows an approximate calculation of the RF field strength.
+
+Use the Power Calibration slider to set the power flux density value to match the current calibration value of a known source or calibrated measuring instrument. Any further scans of the spectrum analyzer will then display approximately the correct power flux density value of the displayed spectrum.
+
+Note: however, with each change of frequency range or antenna change, the current calibration will probably be invalid and will need to be set / noted again.
