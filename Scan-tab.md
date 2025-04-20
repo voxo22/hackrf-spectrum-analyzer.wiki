@@ -49,7 +49,7 @@ RBW is the basic parameter for the resolution of the spectral chart display. It 
 
 The smaller the RBW you set, the more detailed the graph will be. 3 kHz RBW is suitable for displaying small frequency ranges. However, this resolution can be very unclear for larger frequency ranges, so choose a larger RBW. The RBW setting does not affect the scan speed, but it does affect the total number of points on the graph, i.e. memory usage.
 
-If you use the mouse to zoom in/out on the graph, the RBW will be set to the optimal value. In this case, set the required RBW value manually.
+If you use the mouse to zoom in/out on the graph, the RBW will be automatically set to the optimal value. In this case, set the required RBW value manually.
 
 ### Frequency shift
 ### Amplitude offset
