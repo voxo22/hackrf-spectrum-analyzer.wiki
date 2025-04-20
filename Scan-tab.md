@@ -40,6 +40,9 @@ All curves can be displayed simultaneously.
 A special case of display is "**PERSISTENT**", which expresses the representation of certain frequencies over time. Individual times of representation are color-coded. The longer a signal is present at a certain frequency, the "redder" the coloration. Sporadic signals are dark blue to black.
 
 ### Markers
+
+Markers display a small arrow on the spectral chart at the point where the maximum amplitude of the entire displayed frequency range is currently located. The amplitude and frequency values ​​are also listed above the arrow. You can select a marker for the green PEAK curve or the red MAX HOLD curve. The marker checkbox is only displayed if the corresponding curve is displayed.
+
 ### Resolution bandwidth (RBW)
 ### Frequency shift
 ### Amplitude offset
