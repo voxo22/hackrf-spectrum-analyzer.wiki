@@ -4,6 +4,10 @@ The gain slider automatically combines the LNA and VGA sliders. The LNA and VGA 
 Warning: the overall signal strength at the hackRF input must not exceed +10 dBm, in case of activated RF amp max -5 dBm!
 
 ### RF amp
+
+This checkbox controls the internal hackRF's RF amp. Use in case of analysis of very weak signals (RF amp should add extra approx. 14 dB of gain).
+Warning: the total signal strength at the hackRF input must not exceed +10 dBm, in case of activated RF amp max -5 dBm!
+
 ### BiasT
 ### No DC
 ### Spectrum type
