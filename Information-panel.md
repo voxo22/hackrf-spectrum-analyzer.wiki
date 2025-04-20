@@ -1,8 +1,8 @@
 The information panel is a small window above the lower right part of the waterfall. It contains three lines of information that are obtained from the PEAK curve (e.g.):
 
-## RBW: 50 kHz / FFT bins: 846 / 11.8 fps
-## Total peak power: -61 dBm (≈ 81 µW/m²)
-## Max: -76.6 dBm @ 2439.80 MHz
+### RBW: 50 kHz / FFT bins: 846 / 11.8 fps
+### Total peak power: -61 dBm (≈ 81 µW/m²)
+### Max: -76.6 dBm @ 2439.80 MHz
 
 The first line displays the currently calculated resolution bandwidth (RBW), the number of samples (FFT bins) per spectrum, and the waterfall rendering speed in images per second.
 
