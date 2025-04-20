@@ -10,7 +10,7 @@ Arrow buttons allow you to conveniently step through the spectrum. Each key pres
 
 ## HW status line
 
-## Pause button ()
+## Pause button (⏸ ►)
 
 ## VIDEO recording button
 
