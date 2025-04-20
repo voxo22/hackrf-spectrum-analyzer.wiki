@@ -47,9 +47,9 @@ Warning: even after turning off the recording to GIF, it may take a while before
 
 ## DATA recording button
 
-The DATA button starts/stops recording the PEAK curve parameters to a CSV file. You can adjust record interval on the Waterfall/REC tab (once per minute, once per second, once per fraction of second).
+The DATA button starts/stops recording the PEAK curve summary parameters to a CSV file. You can adjust record interval on the Waterfall/REC tab (once per minute, once per second, once per fraction of second).
 
-The file has following content (e.g.):
+The file has following content (e.g. once per second):
 
     Timestamp, Total Spectrum Power [dBm], Power Flux Density [µW/m²], Max Amplitude [dBm], Frequency [MHz]
     2025-04-20 11:19:16,-60.1,12.0,-68.3,951.80
@@ -57,7 +57,7 @@ The file has following content (e.g.):
     2025-04-20 11:19:18,-59.9,13.0,-67.8,951.80
     2025-04-20 11:19:19,-60.0,13.0,-68.2,951.75
 
-Note: Power Flux Density is based on PEAK curve calculations and Power Calibration (see SCAN tab). Max Amplitude represents the value for the entire displayed spectrum and refers to the next Frequency parameter. All these data is also displayed continuously on the information panel.
+Note: Power Flux Density value is based on PEAK curve calculations and Power Calibration (see SCAN tab). Max Amplitude represents the value for the entire displayed spectrum and refers to the next Frequency parameter. All these data is also displayed continuously on the information panel.
 
 The CSV file is saved into the root dir. Name of the file has the following format:
 
