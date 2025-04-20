@@ -1,9 +1,9 @@
-    * [Waterfall](Waterfall)
-    * [Palette start](Palette-start)
-    * [Palette length](Palette-length)
-    * [Speed](Speed)
-    * [Data Log Interval](Data-log-interval)
-    * [Video area](Video-area)
-    * [Video format](Video-format)
-    * [Video resolution](Video-resolution)
-    * [Video framerate](Video-framerate)
+### Waterfall
+### Palette start
+### Palette length
+### Speed
+### Data Log Interval
+### Video area
+### Video format
+### Video resolution
+### Video framerate
