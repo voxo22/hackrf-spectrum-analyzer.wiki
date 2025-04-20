@@ -44,6 +44,13 @@ A special case of display is "**PERSISTENT**", which expresses the representatio
 Markers display a small arrow on the spectral chart at the point where the maximum amplitude of the entire displayed frequency range is currently located. The amplitude and frequency values ​​are also listed above the arrow. You can select a marker for the green PEAK curve or the red MAX HOLD curve. The marker checkbox is only displayed if the corresponding curve is displayed.
 
 ### Resolution bandwidth (RBW)
+
+RBW is the basic parameter for the resolution of the spectral chart display. It represents the smallest unit of resolution of one sample (FFT bin) on the graph. For example, for a frequency range of 40 MHz and an RBW of 50 kHz, one point on the graph represents a bandwidth of 50 kHz, and there are 800 of these points (FFT bins) on the graph in total (0.05 MHz x 800 = 40 MHz).
+
+The smaller the RBW you set, the more detailed the graph will be. 3 kHz RBW is suitable for displaying small frequency ranges. However, this resolution can be very unclear for larger frequency ranges, so choose a larger RBW. The RBW setting does not affect the scan speed, but it does affect the total number of points on the graph, i.e. memory usage.
+
+If you use the mouse to zoom in/out on the graph, the RBW will be set to the optimal value. In this case, set the required RBW value manually.
+
 ### Frequency shift
 ### Amplitude offset
 ### Power calibration
