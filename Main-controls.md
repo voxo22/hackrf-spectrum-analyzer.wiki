@@ -11,7 +11,7 @@ Arrow buttons allow you to conveniently step through the spectrum. Each key pres
 Frequency presets is a fully customizable menu of preset frequency ranges with descriptions. The content is loaded from the **presets.csv** file in the root directory, where the spectrum analyzer executable .jar file is also located.
 The **presets.csv** file has the following format (e.g.):
 
-    Preset Name;Freq Min;Freq Max;RBW;Freq Shift;Amplitude Offset
+    Preset Name; Freq Min; Freq Max; RBW; Freq Shift; Amplitude Offset
     AM radio w/ SpyVerter;0;26;10;-120;7
     CB radio;26;28;3;0;5
     FM radio;88;108;20;0;3
@@ -51,7 +51,7 @@ The DATA button starts/stops recording the PEAK curve parameters to a CSV file. 
 
 The file has following content (e.g.):
 
-    Timestamp,Total Spectrum Power [dBm],Power Flux Density [µW/m²],Max Amplitude [dBm],Frequency [MHz]
+    Timestamp, Total Spectrum Power [dBm], Power Flux Density [µW/m²], Max Amplitude [dBm], Frequency [MHz]
     2025-04-20 11:19:16,-60.1,12.0,-68.3,951.80
     2025-04-20 11:19:17,-59.6,14.0,-66.2,951.80
     2025-04-20 11:19:18,-59.9,13.0,-67.8,951.80
