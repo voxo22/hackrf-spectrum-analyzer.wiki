@@ -9,6 +9,9 @@ This checkbox controls the internal hackRF's RF amp. Use in case of analysis of 
 Warning: the total signal strength at the hackRF input must not exceed +10 dBm, in case of activated RF amp max -5 dBm!
 
 ### BiasT
+
+This checkbox turns on antenna power. 3.3V DC will appear on the antenna connector.
+
 ### No DC
 ### Spectrum type
 ### Markers
