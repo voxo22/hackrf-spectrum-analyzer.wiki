@@ -11,7 +11,7 @@ Arrow buttons allow you to conveniently step through the spectrum. Each key pres
 Frequency presets is a fully customizable menu of preset frequency ranges with descriptions. The content is loaded from the presets.csv file in the root directory, where the spectrum analyzer executable .jar file is also located.
 The presets.csv file has the following format:
 
-### Preset Name;Freq Min;Freq Max;FFT Bin Width;Freq Shift;Amplitude Offset
+#### Preset Name;Freq Min;Freq Max;FFT Bin Width;Freq Shift;Amplitude Offset
 * AM radio;1;21;10;0;0
 * AM radio w/ SpyVerter;2;21;10;-120;7
 * CB radio;26;28;3;0;5
