@@ -1,0 +1,7 @@
+    * [Frequency selector](Frequency-selector)
+    * [Arrow <-- --> buttons](Arrow-buttons)
+    * [Frequency presets](Frequency-presets)
+    * [HW status line](HW-status-line)
+    * [Pause button](Pause-button)
+    * [VIDEO recording button](Video-rec-button)
+    * [DATA recording button](Data-rec-button)
