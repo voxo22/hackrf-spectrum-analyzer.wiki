@@ -35,10 +35,11 @@ The Pause/Play button stops/starts the spectrum scan. After pressing Pause, the 
 
 ## VIDEO recording button
 
-    Video area
-    Video format
-    Video resolution
-    Video framerate
+The VIDEO button starts/stops recording the spectrum analyzer screen to a video file. Since the image data can be very large, it uses compression either to MPEG4 (H.264) format or to GIF animated format. The format, screen resolution, number of frames per second and a specific area of the screen can be adjusted on the Waterfall/REC tab.
+
+Note: the GIF format is more suitable for small, a few-second recordings, suitable for publishing, for example, on websites. The GIF format preserves the original color of the image, usually automatically plays endlessly and you just need to publish it as a regular image. However, it has large dimensions after a few seconds and the spectrum analyzer saves it sequentially to the buffer. Therefore, do not use GIF for several-minute or hour-long recordings, the buffer may overflow and the system may crash.
+
+Warning: even after turning off the recording to GIF, it may take a while before the file is accessible (the buffer must be completely saved to the file).
 
 ## DATA recording button
 
