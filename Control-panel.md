@@ -1,1 +1,1 @@
-The control panel allows you to set various parameters of the spectrum analyzer.
+The control panel is located to the right of the spectral chart and allows you to set various parameters of the spectrum analyzer. It is divided into main controls and 3 subtabs for setting details.
