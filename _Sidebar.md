@@ -9,7 +9,7 @@
   * [Mouse & keyboard controls](Mouse-keyboard-controls)
 * [Waterfall plot](Waterfall-plot)
   * [Information panel](Information-panel)
-* [Control panel](Control-panel)
+* Control panel
   * [Main controls](Main-controls)
   * [SCAN tab](Scan-tab)
   * [PARAMETERS tab](Parameters-tab)
