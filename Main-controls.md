@@ -63,4 +63,6 @@ The CSV file is saved into the root dir. Name of the file has the following form
 
 `# DATA <start_freq>-<stop_freq> MHz <date> <time>.csv`
 
+The CSV file can then be easily imported into a spreadsheet or other commercial web-based statistical analyzer/plotter.
+
 Note: As all the information is obtained from the PEAK curve, turning off the PEAK curve in control panel also disables DATA recording feature and DATA button disappears.
