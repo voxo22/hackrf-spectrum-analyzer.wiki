@@ -2,4 +2,4 @@ Waterfall plot is used to display a short history of a spectral graph. It is an 
 
 The data for the waterfall is derived from the REALTIME curve of the spectral chart. For easier identification of the frequency, a vertical frequency line is displayed when you move the mouse over the waterfall.
 
-Note: Waterfall does not redraw when changing frequency. Scrolling is continuous and for some time after changing frequency it is still filled with previous data, which gradually disappears.
+Note: Waterfall does not redraw when changing frequency range. Scrolling is continuous and for some time after changing frequency it is still filled with previous data, which gradually disappears.
