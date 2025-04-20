@@ -27,6 +27,8 @@ You can set your own preset by simply adding new line between or after other one
 
 ## HW status line
 
+The status line shows the current status of the hackRF. If its presence is detected by the spectrum analyzer (hackRF is connected to the computer, or PortaPack is in HackRF mode), it shows "HW connected". Otherwise, it shows "HW disconnected".
+
 ## Pause button (⏸ ►)
 
 ## VIDEO recording button
