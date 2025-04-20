@@ -35,7 +35,7 @@ The Pause/Play button stops/starts the spectrum scan. After pressing Pause, the 
 
 ## VIDEO recording button
 
-The VIDEO button starts/stops recording the spectrum analyzer screen to a video file. Since the image data can be very large, it uses compression either to MPEG4 (H.264) format or to GIF animated format. The format, screen resolution, number of frames per second and a specific area of the screen can be adjusted on the Waterfall/REC tab. Note: during recording, the screen can be resized or restyled to achieve the optimal conditions. This is normal. After recording, you can resize the screen back to your needs. 
+The VIDEO button starts/stops recording the spectrum analyzer screen to a video file. Since the image data can be very large, it uses compression either to MPEG4 (H.264) format or to GIF animated format. The format, screen resolution, number of frames per second and a specific area of the screen can be adjusted on the Waterfall/REC tab. You can record **only spectrum** area, or **spectrum with waterfall**, or the **full screen**, incl. control panel. Note: during recording, the screen can be resized or restyled to achieve the optimal conditions. This is normal. After recording, you can resize the screen back to your needs. 
 
 The video file is saved into the root dir. Name of the file has the following format:
 
