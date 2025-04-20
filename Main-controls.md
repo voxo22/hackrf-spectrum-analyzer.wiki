@@ -39,7 +39,7 @@ The VIDEO button starts/stops recording the spectrum analyzer screen to a video 
 
 The video file is saved into the root dir. Name of the file has the following format:
 
-`#<video area>_<start_freq>-<stop_freq>MHz_<datestamp>.<gif/mp4>`
+`# <video area> <start_freq>-<stop_freq> MHz <date> <time>.<gif/mp4>`
 
 Note: the GIF format is more suitable for small, a few-second recordings, for publishing e.g. on websites. The GIF format preserves the original color of the image, usually automatically plays endlessly and you can publish it as a regular image. However, the file has large size after a few seconds and the spectrum analyzer saves it sequentially to the buffer. Therefore, do not use GIF for several-minute or hour-long recordings, the buffer may overflow and the system may crash.
 
