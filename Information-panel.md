@@ -4,7 +4,7 @@ The information panel is a small window above the lower right part of the waterf
 ### Total peak power: -61 dBm (≈ 81 µW/m²)
 ### Max: -76.6 dBm @ 2439.80 MHz
 
-The first line displays the currently calculated resolution bandwidth (RBW), the number of samples (FFT bins) per spectrum, and the waterfall rendering speed in images per second.
+The first line displays the currently calculated resolution bandwidth (RBW), the number of samples (FFT bins) per spectrum, and the waterfall rendering speed in frames per second.
 
 The second line displays the total total power for the displayed spectrum. It sums up the individual powers in dBm for each FFT bin. Using this parameter, it is then possible to easily express the total cumulative power per channel for more complex wide-spectrum modulations. At the same time, this parameter is converted to power flux density and thus allows for an approximate calculation of the RF field strength. However, this requires that you first perform a calibration on the control panel according to a known source or a calibrated measuring instrument.
 
