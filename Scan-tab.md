@@ -54,5 +54,15 @@ If you use the mouse to zoom in/out on the graph, the RBW will be automatically 
 If you use Frequency presets, it is necessary to enter the desired RBW value for each defined frequency range in the Presets.csv file, to which the spectrum analyzer should be set after starting the scan.
 
 ### Frequency shift
+
+The frequency shift parameter is used in connection with the use of an up-/down-converter at the hackRF input. For ranges around 0-30 MHz, an up-converter is usually used (e.g. SpyVerter has a shift of 120 MHz, for example, so we need to shift the frequency axis back by -120 MHz). Satellite TV LNBs are down-converters that shift signals with frequencies of 10.7-12.7 GHz to 950-2100 MHz. Here, a positive shift must be set so that the X-axis shows the correct signal frequency.
+
+If you use Frequency presets, it is necessary to enter the desired Shift value for each defined frequency range in the Presets.csv file, to which the spectrum analyzer should be set after starting the scan. Use 0, if no shift is present.
+
 ### Amplitude offset
+
+The Amplitude offset slider shifts the Y axis of the graph of all curves down or up by the selected number of dB. It is used especially if you want to use the entire spectrum dynamics for different frequencies in a comparable way. For example, HackRF has different sensitivity at different frequencies, so certain sections of the graph may appear slightly shifted higher or lower on the Y axis. The RBW setting also affects the shift on the Y axis. The Offset slider will help correct this situation.
+
+If you use Frequency presets, it is necessary to enter the desired Amplitude offset value for each defined frequency range in the Presets.csv file, to which the spectrum analyzer should be set after starting the scan. Use 0, if no offset is present.
+
 ### Power calibration
