@@ -14,13 +14,4 @@
   * [SCAN tab](Scan-tab)
   * [PARAMETERS tab](Parameters-tab)
   * [WATERFALL/REC tab](Waterfall-rec-tab)
-    * [Waterfall](Waterfall)
-    * [Palette start](Palette-start)
-    * [Palette length](Palette-length)
-    * [Speed](Speed)
-    * [Data Log Interval](Data-log-interval)
-    * [Video area](Video-area)
-    * [Video format](Video-format)
-    * [Video resolution](Video-resolution)
-    * [Video framerate](Video-framerate)
 ## Troubleshooting
