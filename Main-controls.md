@@ -13,8 +13,8 @@ The presets.csv file has the following format (e.g.):
 
 #### Preset Name;Freq Min;Freq Max;RBW;Freq Shift;Amplitude Offset
 `AM radio;0;21;10;0;0
-`AM radio w/ SpyVerter;2;21;10;-120;7
-`CB radio;26;28;3;0;5`
+AM radio w/ SpyVerter;2;21;10;-120;7
+CB radio;26;28;3;0;5`
 `FM radio;88;108;20;0;3`
 `DAB+;174;240;50;0;2`
 `TETRA;380;430;50;0;0`
