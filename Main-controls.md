@@ -9,30 +9,30 @@ Arrow buttons allow you to conveniently step through the spectrum. Each key pres
 ## Frequency presets
 
 Frequency presets is a fully customizable menu of preset frequency ranges with descriptions. The content is loaded from the presets.csv file in the root directory, where the spectrum analyzer executable .jar file is also located.
-The presets.csv file has the following format:
+The presets.csv file has the following format (e.g.):
 
-#### Preset Name;Freq Min;Freq Max;FFT Bin Width;Freq Shift;Amplitude Offset
-AM radio;1;21;10;0;0
+#### Preset Name;Freq Min;Freq Max;RBW;Freq Shift;Amplitude Offset
+`AM radio;0;21;10;0;0`
 
-AM radio w/ SpyVerter;2;21;10;-120;7
+`AM radio w/ SpyVerter;2;21;10;-120;7`
 
-CB radio;26;28;3;0;5
+`CB radio;26;28;3;0;5`
 
-FM radio;88;108;20;0;3
+`FM radio;88;108;20;0;3`
 
-DAB+;174;240;50;0;2
+`DAB+;174;240;50;0;2`
 
-TETRA;380;430;50;0;0
+`TETRA;380;430;50;0;0`
 
-ISM 433;431;435;3;0;12
+`ISM 433;431;435;3;0;12`
 
-DVB-T;470;694;200;0;-5
+`DVB-T;470;694;200;0;-5`
 
-ISM 868;863;870;3;0;12
+`ISM 868;863;870;3;0;12`
 
-DECT;1880;1900;10;0;5
+`DECT;1880;1900;10;0;5`
 
-Wi-Fi 2.4 / Bluetooth;2400;2483;100;0;-1
+`Wi-Fi 2.4 / Bluetooth;2400;2483;100;0;-1`
 ...
 
 ## HW status line
