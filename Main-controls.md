@@ -4,7 +4,7 @@ The Frequency selector consists of a pair of fields Frequency start [MHz] and Fr
 
 ## Arrow buttons (<-- -->)
 
-Arrow buttons allow you to conveniently step through the spectrum. Each key press moves the frequency range backward - forward to set the new previous or next frequency range. 10% overlap preserves partial frequency ranges at the boundaries, so that you do not miss these frequencies. The function of these arrow keys corresponds to the function of keyboard arrow keys, when spectrum chart is mouse focused.
+Arrow buttons allow you to conveniently step through the spectrum. Each key press moves the frequency range backward - forward to set the new previous or next frequency range. 10% overlap preserves partial frequency ranges at the boundaries, so that you do not miss these frequencies. The function of these arrow buttons corresponds to the function of keyboard arrow keys, when spectrum chart is mouse focused.
 
 ## Frequency presets
 
