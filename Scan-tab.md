@@ -19,6 +19,11 @@ Use this checkbox to get rid of spur artifacts in spectrum chart and waterfall. 
 Spur artifact filtering takes a fraction of a second to load a representative evaluation sample. If artifacts appear even with the checkbox checked, uncheck it and check it again. This is usually necessary after switching frequency ranges.
 
 ### Spectrum type
+
+These checkboxes enable and disable individual types of curves on the spectrum chart. Enabling some curves also activates other possible settings on the Parameters tab that are related to them.
+
+Note: Disabling the PEAK curve will stop displaying the information panel in the lower right corner of the waterfall and it will not be possible to enable DATA recording (the DATA button will disappear).
+
 ### Markers
 ### Resolution bandwidth (RBW)
 ### Frequency shift
