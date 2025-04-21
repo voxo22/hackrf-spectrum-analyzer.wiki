@@ -27,6 +27,7 @@ You can select the recording:
 The last option will create the largest file in the same amount of time.
 
 On the Parameters tab set:
+
     "Peak Hold Time = 0" for the interval 1x per 1/10 second
     "Peak Hold Time = 1" for the interval 1x per second
     "Peak Hold Time = 60" for the interval 1x per minute
