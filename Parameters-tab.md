@@ -25,6 +25,11 @@ In the case of short-amplitude pulse analysis, various holding methods can be us
 Note: This parameter is only displayed if the PEAK curve is displayed.
 
 ### Persistent Decay Rate
+
+A persistent chart is a specific type of spectral analysis that displays the frequency of occurrence of an amplitude at a given frequency in color. In order to capture rapid amplitude changes in some cases, a certain display hold time is applied. The decay rate parameter determines the time in seconds at which the colored points disappear from the chart.
+
+Note: This parameter is only displayed if a PERSISTENT chart is displayed.
+
 ### Average Iterations
 ### Average Offset
 ### Frequency Allocation Bands
