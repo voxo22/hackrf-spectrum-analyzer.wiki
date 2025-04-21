@@ -44,7 +44,7 @@ Note: This slider is only displayed if the AVERAGE curve is displayed.
 
 ### Frequency Allocation Bands
 
-The frequency allocation bands drop-down list allows you to select various user-defined frequency band descriptions. The drop-down list entries are loaded automatically based on the presence of CSV files in the "freq" directory. They are sorted alphabetically by file name. If you want to prioritize a particular file to be displayed after startup, rename it so that it is first in the alphabet.
+The frequency allocation bands drop-down list allows you to select various user-defined frequency band descriptions. The drop-down list entries are loaded automatically based on the presence of CSV files in the "freq" folder. They are sorted alphabetically by file name. If you want to prioritize a particular file to be displayed after startup, rename it so that it is first in the alphabet.
 Frequency band descriptions are a very useful tool for navigating the spectrum. You can create your own by simply modifying existing files.
 The CSV file has the following format (for example):
 
