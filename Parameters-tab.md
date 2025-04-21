@@ -37,4 +37,9 @@ This parameter determines the number of averaging iterations for displaying the 
 Note: This parameter is only displayed if the AVERAGE curve is displayed.
 
 ### Average Offset
+
+With this slider the AVERAGE curve can be "moved" along the Y-axis, as in some cases it can undesirably hide below the -100 dBm limit.
+
+Note: This slider is only displayed if the AVERAGE curve is displayed.
+
 ### Frequency Allocation Bands
