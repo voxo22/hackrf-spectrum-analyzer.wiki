@@ -1,6 +1,6 @@
 ### Timestamp
 
-The Timestamp checkbox enables the display of a data marker in the upper left corner of the spectral chart. If you are making a VIDEO recording of the spectrum, the timestamp will be part of it.
+The Timestamp checkbox enables the display of a current date and time in the upper left corner of the spectral chart. If you are making a VIDEO recording of the spectrum, the timestamp will be part of it.
 
 ### Lines Thickness
 ### Peak Fallout Time
