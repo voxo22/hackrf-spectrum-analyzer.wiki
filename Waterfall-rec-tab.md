@@ -1,6 +1,6 @@
 ### Waterfall
 
-This checkbox starts/stop the Waterfall movement.
+This checkbox starts/stops the Waterfall movement.
 
 ### Palette start
 ### Palette length
