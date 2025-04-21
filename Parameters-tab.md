@@ -48,7 +48,7 @@ The frequency allocation bands drop-down list allows you to select various user-
 Frequency band descriptions are a very useful tool for navigating the spectrum. You can create your own by simply modifying existing files.
 The file has the following format (for example):
 
-    "Country";"Frequency Range";"Allocations";"Applications"
+    "Country";"Frequency Range";"Applications";"Color"
     "SK";"5900 - 6200 kHz";"49m SW radio";"#0000FF"
     "SK";"21000 - 21450 kHz";"15m HAM";"#DEB887"
     "SK";"87.500 - 108.000 MHz";"FM radio";"#9400D3"
