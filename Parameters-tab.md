@@ -43,3 +43,21 @@ With this slider the AVERAGE curve can be "moved" along the Y-axis, as in some c
 Note: This slider is only displayed if the AVERAGE curve is displayed.
 
 ### Frequency Allocation Bands
+
+The frequency allocation bands drop-down list allows you to select various user-defined frequency band descriptions. The drop-down list entries are loaded automatically based on the presence of CSV files in the "freq" directory. They are sorted alphabetically by file name. If you want to prioritize a particular file to be displayed after startup, rename it so that it is first in the alphabet.
+Frequency band descriptions are a very useful tool for navigating the spectrum. You can create your own by simply modifying existing files.
+The file has the following format (for example):
+
+    "Country";"Frequency Range";"Allocations";"Applications"
+    "SK";"5900 - 6200 kHz";"49m SW radio";"#0000FF"
+    "SK";"21000 - 21450 kHz";"15m HAM";"#DEB887"
+    "SK";"87.500 - 108.000 MHz";"FM radio";"#9400D3"
+    "SK";"174.000 - 240.000 MHz";"DAB+";"#FF69B4"
+    "SK";"431.000 - 435.000 MHz";"ISM 433";"#DC143C"
+    "SK";"703.000 - 713.000 MHz";"LTE700/O2/uplink";"#00658c"
+    "SK";"713.000 - 723.000 MHz";"LTE700/Telekom/uplink";"#e70073"
+    "SK";"723.000 - 733.000 MHz";"LTE700/Orange/uplink";"#ff6500"
+    "SK";"758.000 - 768.000 MHz";"LTE700/O2/downlink";"#00658c"
+    "SK";"768.000 - 778.000 MHz";"LTE700/Telekom/downlink";"#e70073"
+    "SK";"778.000 - 788.000 MHz";"LTE700/Orange/downlink";"#ff6500"
+
