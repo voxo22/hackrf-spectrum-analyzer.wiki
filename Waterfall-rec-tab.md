@@ -15,7 +15,7 @@ On the right side of the spectral chart, a narrow strip (palette) is displayed, 
 
 This slider sets the speed of the waterfall scrolling. However, decreasing the speed will result in some very short pulses not being displayed. To not miss any short amplitude change on the waterfall, set the speed to 10.
 
-## REC parameters
+## Recording parameters
 ### Data Log Interval
 ### Video area
 ### Video format
