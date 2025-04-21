@@ -61,4 +61,4 @@ The file has the following format (for example):
     "SK";"768.000 - 778.000 MHz";"LTE700/Telekom/downlink";"#e70073"
     "SK";"778.000 - 788.000 MHz";"LTE700/Orange/downlink";"#ff6500"
 
-You can define the frequency range in kHz or MHz. Specify the frequencies at which the bar will be colored in the upper part of the spectral chart. Specify the text description to be displayed in the bar. The "/" character creates a new line. The last parameter specifies the color shade of the bar in HEX code. The bars are semi-transparent.
+You can define the frequency range in kHz or MHz. Specify the text description to be displayed on the bar. The "/" character creates a new line. The last parameter specifies the color shade of the bar in HEX code. The bars are semi-transparent.
