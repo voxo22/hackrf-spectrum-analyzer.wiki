@@ -35,6 +35,16 @@ On the Parameters tab it is recommended to set:
     "Peak Hold Time = 60" for the interval 1x per minute
 
 ### Video area
+
+If you plan to make a VIDEO recording, first select the area of ​​the screen you want to record.
+
+You can choose to record:
+* SPEC - only the spectral chart
+* SP+W - spectral chart and waterfall
+* FULL - full screen (including the Control panel)
+
+The last option will create the largest file in the same amount of time.
+
 ### Video format
 ### Video resolution
 ### Video framerate
