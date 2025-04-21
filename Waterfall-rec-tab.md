@@ -17,6 +17,20 @@ This slider sets the speed of the waterfall scrolling. However, decreasing the s
 
 ## Recording parameters
 ### Data Log Interval
+
+If you plan to make a DATA record, first select the data collection interval. Statistical data is collected from the PEAK curve, this curve must be displayed.
+You can select the recording:
+* 1x per minute
+* 1x per second
+* 1x per fraction of a second (1/10s)
+
+The last option will create the largest file in the same amount of time.
+
+On the Parameters tab set:
+    "Peak Hold Time = 0" for the interval 1x per 1/10 second
+    "Peak Hold Time = 1" for the interval 1x per second
+    "Peak Hold Time = 60" for the interval 1x per minute
+
 ### Video area
 ### Video format
 ### Video resolution
