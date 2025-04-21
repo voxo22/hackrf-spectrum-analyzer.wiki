@@ -31,5 +31,10 @@ A persistent chart is a specific type of spectral analysis that displays the fre
 Note: This parameter is only displayed if a PERSISTENT chart is displayed.
 
 ### Average Iterations
+
+This parameter determines the number of averaging iterations for displaying the AVERAGE curve. Continuous amplitudes are preserved by averaging and sporadic ones are filtered. The iterations are calculated from REALTIME data, you can choose to average from 20, 50 or 80 iterations. The higher the number of iterations, the smoother the display, but short pulses will definitely be filtered out.
+
+Note: This parameter is only displayed if the AVERAGE curve is displayed.
+
 ### Average Offset
 ### Frequency Allocation Bands
