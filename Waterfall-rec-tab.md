@@ -67,3 +67,5 @@ You can choose the size:
 Note: Video resolution is limited by your screen resolution.
 
 ### Video framerate
+
+If you plan to record VIDEO, first select the video framerate. For a smooth GIF animated image, 15 fps is enough (non-linear timing), for a smooth MP4, you must select at least 20 fps. If you plan to record, for example, only sequential screenshots, select 1 fps.
