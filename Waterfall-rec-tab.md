@@ -46,5 +46,16 @@ You can choose to record:
 The last option will create the largest file in the same amount of time.
 
 ### Video format
+
+If you plan to make a VIDEO recording, first select the file format.
+
+You can choose to record in:
+* GIF - original color and sharpness, bitmap compression, nonlinear timing, demanding on disk space and buffer size (usually suitable only for a few seconds of video)
+* MP4 - H.264 compression, can be slightly discolored and softy (you may want to use thicker lines), linear timing (the timestamp on the image corresponds to the real playback time), unlimited recording, saves disk space
+
+Note: the GIF format is more suitable for small, a few-second recordings, for publishing e.g. on websites. The GIF format preserves the original color of the image, usually automatically plays endlessly and you can publish it as a regular image. However, the file has large size after a few seconds and the spectrum analyzer saves it sequentially to the buffer. Therefore, do not use GIF for several-minute or hour-long recordings, the buffer may overflow and the system may crash.
+
+Warning: even after turning off the recording to GIF, it may take a while before the file is accessible (the buffer must be completely flushed to the file).
+
 ### Video resolution
 ### Video framerate
