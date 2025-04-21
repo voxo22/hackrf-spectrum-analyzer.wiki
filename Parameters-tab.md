@@ -13,6 +13,11 @@ In the case of analyzing short amplitude pulses, various hold methods can be app
 Note: This parameter is only displayed if the PEAK curve is displayed.
 
 ### Peak Fall Threshold
+
+In the case of analyzing short amplitude pulses, various hold methods can be applied to the PEAK curve. While the increase in amplitude is recorded immediately (similar to REALTIME), the PEAK curve holds its position on the chart for a certain time. PEAK fall threshold time determines how smoothly the peak amplitude will fall to its "minimum" until another pulse at the same frequency arrives. In practice, this means that the PEAK curve is constantly "falling", this parameter determines how many fall steps are to be skipped.
+
+Note: This parameter is only displayed if the PEAK curve is displayed.
+
 ### Peak Hold Time
 ### Persistent Decay Rate
 ### Average Iterations
