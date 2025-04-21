@@ -58,4 +58,12 @@ Note: the GIF format is more suitable for small, a few-second recordings, for pu
 Warning: even after turning off the recording to GIF, it may take a while before the file is accessible (the buffer must be completely flushed to the file).
 
 ### Video resolution
+
+If you plan to record VIDEO, first select the image resolution.
+
+You can choose the size:
+360p, 540p, 720p or 1080p
+
+Note: Video resolution is limited by your screen resolution.
+
 ### Video framerate
