@@ -28,7 +28,7 @@ The last option will create the largest file in the same amount of time.
 
 On the Parameters tab it is recommended to set:
 
-    "Peak fallout time = 1" for any "Data Log Interval" option
+    "Peak Fallout Time = 1" for any "Data Log Interval" option
 
     "Peak Hold Time = 0" for the interval 1x per 1/10 second
     "Peak Hold Time = 1" for the interval 1x per second
