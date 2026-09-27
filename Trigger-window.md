@@ -41,6 +41,11 @@ The operator defines how measured values are compared to the threshold. The thre
 ## Sound and log
 
 The trigger can play a sound when an event is detected and can write trigger events to a CSV log.
+The CSV file is saved into the root dir. Name of the file has the following format:
+
+`# TRIG <start_freq>-<stop_freq> MHz <date> <time>.csv`
+
+The CSV file can then be easily imported into a spreadsheet.
 
 ## Event list
 
