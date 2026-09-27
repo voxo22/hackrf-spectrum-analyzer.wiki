@@ -11,7 +11,12 @@
   * [Information panel](Information-panel)
 * [Context help](Context-help)
 * [Trigger window](Trigger-window)
-* [I/Q analyzer](IQ-analyzer)
+* Control panel
+  * [Main controls](Main-controls)
+  * [SWEEP tab](Sweep-tab)
+  * [PARAMETERS tab](Parameters-tab)
+  * [WATERFALL/REC tab](Waterfall-rec-tab)
+* [Time-domain I/Q analyzer](IQ-analyzer)
   * [Signal tester](Signal-tester)
     * [RAW signal test](Signal-tester-RAW)
     * [DAB signal test](Signal-tester-DAB)
@@ -22,9 +27,4 @@
     * [LTE signal test](Signal-tester-LTE)
     * [5G NR signal test](Signal-tester-5G-NR)
     * [UMTS signal test](Signal-tester-UMTS)
-* Control panel
-  * [Main controls](Main-controls)
-  * [SWEEP tab](Sweep-tab)
-  * [PARAMETERS tab](Parameters-tab)
-  * [WATERFALL/REC tab](Waterfall-rec-tab)
 ## Troubleshooting
