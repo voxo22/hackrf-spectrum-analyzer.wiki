@@ -1,1 +1,0 @@
-Displays continuous flow of chart history

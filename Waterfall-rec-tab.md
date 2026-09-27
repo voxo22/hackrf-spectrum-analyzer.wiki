@@ -1,7 +1,15 @@
 ## Waterfall parameters
 ### Waterfall
 
-This checkbox starts/stops the Waterfall movement.
+The **WFall** checkbox shows or hides the waterfall display under the spectrum chart.
+
+### Date
+
+The **Date** checkbox shows or hides the date/time stamp overlay. In live mode it shows the current date and time. In replay mode it follows the recorded/replayed time. If you record video with the timestamp visible, it becomes part of the recorded image.
+
+### InfoBox
+
+The **InfoBox** checkbox shows or hides the sweep information box in the lower right corner of the waterfall. It displays useful live or replay parameters such as RBW, FFT bin count, waterfall speed, total spectrum power, power flux density and current maximum level/frequency.
 
 ### Palette start
 
@@ -18,7 +26,7 @@ This slider sets the speed of the waterfall scrolling. However, decreasing the s
 ## Recording parameters
 ### Data Log Interval
 
-If you plan to make a DATA record, first select the data collection interval. Statistical data is collected from the PEAK curve, this curve must be displayed.
+If you plan to make a DATA record, first select the data collection interval. Statistical data is collected from the PEAK trace, this trace must be displayed.
 You can select the recording:
 * 1x per minute
 * 1x per second

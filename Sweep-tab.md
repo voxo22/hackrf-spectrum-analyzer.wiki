@@ -20,28 +20,28 @@ Spur artifact filtering takes a fraction of a second to load a representative ev
 
 ### Spectrum type
 
-These checkboxes enable and disable individual types of curves on the spectrum chart. Enabling some curves also activates other possible settings on the Parameters tab that are related to them. You can choose from 4 different curves:
+These checkboxes enable and disable individual types of traces on the spectrum chart. Enabling some traces also activates other possible settings on the Parameters tab that are related to them. You can choose from 4 different traces:
 
 * REALTIME - white
 * PEAK - green
 * AVERAGE - yellow
 * MAX HOLD - red
 
-The **REALTIME** curve shows instantaneous samples that were captured by hackRF and since it is a very fast, constantly repeating process even hundreds of times per second, it can be very difficult to read in the case of very short pulses. Therefore, other curves are also available, such as:
+The **REALTIME** trace shows instantaneous samples that were captured by hackRF and since it is a very fast, constantly repeating process even hundreds of times per second, it can be very difficult to read in the case of very short pulses. Therefore, other traces are also available, such as:
 
-The **PEAK** curve shows instantaneous samples, to which a holding algorithm is applied, which you can set according to your own requirements. The Peak curve can gradually decrease if the same or higher value is not repeated immediately after the peak (maximum) is captured. It is therefore ideal for monitoring the course over time, which everyone can adapt to their own needs. The PEAK curve is the source of statistical calculations, the results of which are in the lower right corner of the Waterfall. By turning off the PEAK curve, this data will no longer be displayed. At the same time, some PEAK curve data is recorded if DATA recording is turned on. Therefore, after turning off the PEAK curve, it is not possible to record DATA to the log.
+The **PEAK** trace shows instantaneous samples, to which a holding algorithm is applied, which you can set according to your own requirements. The PEAK trace can gradually decrease if the same or higher value is not repeated immediately after the peak (maximum) is captured. It is therefore ideal for monitoring the course over time, which everyone can adapt to their own needs. The PEAK trace is the source of statistical calculations, the results of which are in the lower right corner of the Waterfall. By turning off the PEAK trace, this data will no longer be displayed. At the same time, some PEAK trace data is recorded if DATA recording is turned on. Therefore, after turning off the PEAK trace, it is not possible to record DATA to the log.
 
-The **AVERAGE** curve shows data that is the average of several PEAK curves. The number of iterations can be set in the Params tab. At the same time, the AVERAGE curve can be "moved" along the Y-axis, as in some cases it can undesirably hide below the -100 dBm limit.
+The **AVERAGE** trace shows data that is the average of several PEAK traces. The number of iterations can be set in the Params tab. At the same time, the AVERAGE trace can be "moved" along the Y-axis, as in some cases it can undesirably hide below the -100 dBm limit.
 
-The **MAX HOLD** curve shows the maximum values ​​that the PEAK curve has reached, but these are remembered on the screen.
+The **MAX HOLD** trace shows the maximum values ​​that the PEAK trace has reached, but these are remembered on the screen.
 
-All curves can be displayed simultaneously.
+All traces can be displayed simultaneously.
 
 A special case of display is "**PERSISTENT**", which expresses the representation of certain frequencies over time. Individual times of representation are color-coded. The longer a signal is present at a certain frequency, the "redder" the coloration. Sporadic signals are dark blue to black.
 
 ### Markers
 
-Markers display a small arrow on the spectral chart at the point where the maximum amplitude of the entire displayed frequency range is currently located. The amplitude and frequency values ​​are also listed above the arrow. You can select a marker for the green PEAK curve or the red MAX HOLD curve. The marker checkbox is only displayed if the corresponding curve is displayed.
+Markers display a small arrow on the spectral chart at the point where the maximum amplitude of the entire displayed frequency range is currently located. The amplitude and frequency values ​​are also listed above the arrow. You can select a marker for the green PEAK trace or the red MAX HOLD trace. The marker checkbox is only displayed if the corresponding trace is displayed.
 
 ### Resolution bandwidth (RBW)
 
@@ -61,7 +61,7 @@ If you use Frequency presets, it is necessary to enter the desired Shift value f
 
 ### Amplitude offset
 
-The Amplitude offset slider shifts the Y axis of the graph of all curves down or up by the selected number of dB. It is used especially if you want to use the entire spectrum dynamics for different frequencies in a comparable way. For example, HackRF has different sensitivity at different frequencies, so certain sections of the graph may appear slightly shifted higher or lower on the Y axis. The RBW setting also affects the shift on the Y axis. The Offset slider will help correct this situation.
+The Amplitude offset slider shifts the Y axis of the graph of all traces down or up by the selected number of dB. It is used especially if you want to use the entire spectrum dynamics for different frequencies in a comparable way. For example, HackRF has different sensitivity at different frequencies, so certain sections of the graph may appear slightly shifted higher or lower on the Y axis. The RBW setting also affects the shift on the Y axis. The Offset slider will help correct this situation.
 
 If you use Frequency presets, it is necessary to enter the desired Amplitude offset value for each defined frequency range in the Presets.csv file, to which the spectrum analyzer should be set after starting the scan. Use 0, if no offset is present.
 
@@ -72,3 +72,21 @@ The power calibration slider is used to correct the display of the total power f
 Use the Power Calibration slider to set the power flux density value to match the current calibration value of a known source or calibrated measuring instrument. Any further scans of the spectrum analyzer will then display approximately the correct power flux density value of the displayed spectrum.
 
 Note: however, with each change of frequency range or antenna change, the current calibration will probably be invalid and will need to be set / noted again.
+
+### I/Q replay controls
+
+When an I/Q WAV or raw PCM file is opened with the REPLAY button, the Sweep tab also shows additional controls for replayed I/Q data. These controls are hidden during normal live spectrum sweep.
+
+The **Audio** checkbox enables audio demodulation from the replayed I/Q signal. The slider next to it controls audio volume, and the **AM/FM** selector chooses the demodulation mode.
+
+If only a part of the replay spectrum is selected on the chart, audio demodulation uses that selected channel or spectrum interval. Without a selection, it uses the available replay spectrum.
+
+The **Burst det** checkbox enables burst detection during I/Q replay analysis. Burst activity can then be used for quick visual inspection of pulsed or packet-like signals.
+
+The **TX** checkbox enables transmit replay through the connected HackRF. The TX power slider sets the output VGA gain from 0 to 47. The RF amp checkbox can also increase transmit output level when enabled.
+
+The TX frequency field contains the transmit center frequency in MHz. By default it follows the center frequency detected from the replay file name or file header. Enable **Custom freq** if you want to enter a different transmit center frequency manually.
+
+Together with the I/Q recording function in the I/Q analyzer, I/Q replay with TX can be used as a practical RF signal recorder/player.
+
+Warning: TX replay transmits real RF signal from HackRF. Use it carefully, only with suitable attenuation/load or on allowed frequencies, and make sure you comply with local regulations.

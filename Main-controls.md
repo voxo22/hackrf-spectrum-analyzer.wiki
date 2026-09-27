@@ -2,9 +2,17 @@
 
 The Frequency selector consists of a pair of fields Frequency start [MHz] and Frequency stop [MHz]. They show the current start and end of the frequency range. The + and - buttons above and below each digit allow you to set the units, tens, hundreds and thousands sequentially. The minimum lower frequency (start) is 0 MHz and the maximum upper frequency (stop) is 7250 MHz. The minimum range of the frequency spectrum is 1 MHz.
 
+## Ranges field
+
+The Ranges text field allows manual entry of one or more sweep ranges in MHz. Enter a single range as `start-stop`, for example `920-960`.
+
+Multiple ranges can be entered as comma-separated intervals, for example `920-960,1805-1880,2620-2690`. In this mode the analyzer uses a compressed spectrum display: unused frequency gaps are skipped, the sweep is faster, and the X axis shows the selected ranges stitched together.
+
+When Frequency Shift is active, the Ranges field uses the shifted display frequency, the same as the frequency selectors and chart labels. HackRF tuning remains internally converted to the correct unshifted hardware frequency.
+
 ## Arrow buttons (<-- -->)
 
-Arrow buttons allow you to conveniently step through the spectrum. Each key press moves the frequency range backward - forward to set the new previous or next frequency range. 10% overlap preserves partial frequency ranges at the boundaries, so that you do not miss these frequencies. The function of these arrow buttons corresponds to the function of keyboard arrow keys, when spectrum chart is mouse focused.
+Arrow buttons allow you to conveniently pan through the spectrum. Each key press moves the frequency range backward - forward to set the new previous or next frequency range. 10% overlap preserves partial frequency ranges at the boundaries, so that you do not miss these frequencies. The function of these arrow buttons corresponds to the function of keyboard arrow keys, when spectrum chart is mouse focused.
 
 ## Frequency presets
 
@@ -24,6 +32,7 @@ The **presets.csv** file has the following format (e.g.):
     SAT TV LNB low;10700;11700;1000;9750;-10
 
 You can set your own preset by simply adding new line between or after other ones. Semicolon is the field delimiter. Specify custom **preset name**, **frequency start**, **frequency end**, **resolution bandwidth** (see [options](https://github.com/voxo22/hackrf-spectrum-analyzer/wiki/Basic-characteristics)), **frequency shift** in case of use up-/down-converter (see [options](https://github.com/voxo22/hackrf-spectrum-analyzer/wiki/Basic-characteristics)) and **amplitude offset** (in dBm) to maintain idle amplitude line at desired level, e.g. -100 dBm.
+If you want to have a compressed spectrum with multiple ranges in preset, use -1 as start frequency and ranges of frequencies separated with comma as stop frequency parameter., e.g. LTE downlink;-1;791-821,1805-1880,2620-2690;50;0;0
 
 ## HW status line
 
@@ -31,11 +40,27 @@ The status line shows the current status of the hackRF. If its presence is detec
 
 ## Pause button (⏸ ►)
 
-The Pause/Play button stops/starts the spectrum scan. After pressing Pause, the screen remains frozen with the data from the last scan.
+The Pause/Play button stops/starts the live spectrum scan or replay playback. After pressing Pause, the screen remains frozen with the data from the last scan or replay frame.
+
+## Trigger button
+
+The TRIGGER button opens the trigger window for detecting signal events. A trigger can monitor a selected frequency range and detect events from realtime spectrum level, detected peaks or total power. Trigger events can be logged and, in replay mode, searched in the currently opened replay file.
+
+See also: [Trigger window](Trigger-window).
+
+## Replay button
+
+The REPLAY button opens a recorded HSR, I/Q WAV or I/Q PCM file for replay.
+
+HSR replay restores spectrum and waterfall data captured by the analyzer. HSR files do not contain I/Q samples, so they cannot be used for time-domain zoom, demodulation or signal testing.
+
+I/Q WAV and PCM replay can be used from any source, not only HackRF recordings. The file name should contain center frequency information in Hz or kHz, for example `433920kHz`, so the signal can be centered on frequency axis. Raw PCM file names should also contain bit depth and sample rate in Msps, delimited by underscores. Example: `433920kHz_16b_10.pcm` means 16-bit samples at 10 Msps. WAV files contain all the information in its header.
+
+During replay the frequency panel shows the recorded display range, recording date/time and progress. You can click the green replay progress bar to jump to another position in the file, or use PAUSE and STOP on the toolbar.
 
 ## VIDEO recording button
 
-The VIDEO button starts/stops recording the spectrum analyzer screen to a video file. Since the image data can be very large, it uses compression either to MPEG4 (H.264) format or to GIF animated format. The format, screen resolution, number of frames per second and a specific area of the screen can be adjusted on the Waterfall/REC tab. You can record **only spectrum** area, or **spectrum with waterfall**, or the **full screen**, incl. control panel. Note: during recording, the screen can be resized or restyled to achieve the optimal conditions. This is normal. After recording, you can resize the screen back to your needs. 
+The VIDEO button starts/stops recording the spectrum analyzer screen to a video file. Since the image data can be very large, it uses compression either to MPEG4 (H.264) format or to GIF animated format. The format, screen resolution, number of frames per second and a specific area of the screen can be adjusted on the Waterfall/REC tab. You can record **only spectrum** area, or **spectrum with waterfall**, or the **full screen**, incl. control panel. Note: during recording, the screen will be resized or restyled to achieve the optimal conditions. This is normal. After recording, you can resize the screen back to your needs.
 
 The video file is saved into the root dir. Name of the file has the following format:
 
@@ -47,7 +72,17 @@ Warning: even after turning off the recording to GIF, it may take a while before
 
 ## DATA recording button
 
-The DATA button starts/stops recording the PEAK curve summary parameters to a CSV file. You can adjust record interval on the Waterfall/REC tab (once per minute, once per second, once per fraction of second).
+The DATA button starts/stops native HSR full spectrum data recording. HSR can be replayed later with the REPLAY button as it was captured live, including spectrum, waterfall and date/time information.
+
+Note: native HSR format does not contain I/Q samples, so it cannot be used for zooming into time-domain analysis or demodulation. For that purpose, use I/Q recording in the I/Q analyzer window.
+
+The HSR file is saved into the root dir. Name of the file has the following format:
+
+`# DATA <start_freq>-<stop_freq> MHz <date> <time>.hsr`
+
+## STATS recording
+
+STATS logging starts/stops recording PEAK trace summary parameters to a CSV file. You can adjust record interval on the Waterfall/REC tab (once per minute, once per second, once per fraction of second).
 
 The file has following content (e.g. once per second):
 
@@ -57,12 +92,12 @@ The file has following content (e.g. once per second):
     2025-04-20 11:19:18,-59.9,13.0,-67.8,951.80
     2025-04-20 11:19:19,-60.0,13.0,-68.2,951.75
 
-Note: Power Flux Density value is based on PEAK curve calculations and Power Calibration (see SCAN tab). Max Amplitude represents the value for the entire displayed spectrum and refers to the next Frequency parameter. All these data is also displayed continuously on the information panel.
+Note: Power Flux Density value is based on PEAK trace calculations and Power Calibration (see SWEEP tab). Max Amplitude represents the value for the entire displayed spectrum and refers to the next Frequency parameter. All these data is also displayed continuously on the information panel.
 
 The CSV file is saved into the root dir. Name of the file has the following format:
 
-`# DATA <start_freq>-<stop_freq> MHz <date> <time>.csv`
+`# STATS <start_freq>-<stop_freq> MHz <date> <time>.csv`
 
 The CSV file can then be easily imported into a spreadsheet or other commercial web-based statistical analyzer/plotter.
 
-Note: As all the information is obtained from the PEAK curve, turning off the PEAK curve in control panel also disables DATA recording feature and DATA button disappears.
+Note: As all the information is obtained from the PEAK trace, turning off the PEAK trace in control panel also disables STATS recording feature and STATS button disappears.
