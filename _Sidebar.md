@@ -18,7 +18,7 @@
   * [WATERFALL/REC tab](Waterfall-rec-tab)
 * [Time-domain I/Q analyzer](IQ-analyzer)
   * [Signal tester](Signal-tester)
-    * [RAW signal test](Signal-tester-RAW)
+    * [General QAM signal test](Signal-tester-RAW)
     * [DAB signal test](Signal-tester-DAB)
     * [DVB-T signal test](Signal-tester-DVB-T)
     * [DVB-T2 signal test](Signal-tester-DVB-T2)
