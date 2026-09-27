@@ -1,4 +1,4 @@
-# RAW Signal Test
+# General QAM Signal Test
 
 RAW mode is a generic I/Q quality monitor. It does not decode a specific radio standard. It checks whether the selected I/Q signal is suitable for recording, replay or further analysis.
 
