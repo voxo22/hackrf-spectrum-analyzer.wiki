@@ -1,4 +1,4 @@
-# FM RDS Signal Test
+# FM RDS Signal Analyzer
 
 FM RDS mode decodes the 57 kHz Radio Data System subcarrier from a broadcast FM signal.
 

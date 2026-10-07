@@ -93,9 +93,9 @@ These options apply to the separate I/Q analyzer window, either with live HackRF
 * Burst trigger pre-history presets: 10 %, 25 %, 50 %, 75 %
 * Burst trigger threshold slider: 1 - 181, lower value is more sensitive
 
-## Signal tester
+## Signal analyzer
 
-These decoder/test modes are available from the I/Q analyzer.
+These signal-analysis modes are available from the I/Q analyzer.
 
 * Generic QAM
 * FM RDS
@@ -106,8 +106,10 @@ These decoder/test modes are available from the I/Q analyzer.
 * UMTS 3G
 * LTE 4G
 * NR 5G
+* Wi-Fi
+* ISM 868
 
-See also: [Signal tester](Signal-tester).
+See also: [Signal analyzer](Signal-analyzer).
 
 ## Recording
 

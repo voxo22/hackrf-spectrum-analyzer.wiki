@@ -75,7 +75,7 @@ Note: however, with each change of frequency range or antenna change, the curren
 
 ### I/Q replay controls
 
-When an I/Q WAV or raw PCM file is opened with the REPLAY button, the Sweep tab also shows additional controls for replayed I/Q data. These controls are hidden during normal live spectrum sweep.
+When an I/Q WAV, raw PCM, or CU8 file is opened with the REPLAY button, the Sweep tab also shows additional controls for replayed I/Q data. These controls are hidden during normal live spectrum sweep.
 
 The **Audio** checkbox enables audio demodulation from the replayed I/Q signal. The slider next to it controls audio volume, and the **AM/FM** selector chooses the demodulation mode.
 

@@ -1,4 +1,4 @@
-# UMTS Signal Test
+# UMTS Signal Analyzer
 
 UMTS/WCDMA mode searches for downlink scrambling codes, decodes CPICH/BCH/System Information and estimates code-domain air load.
 

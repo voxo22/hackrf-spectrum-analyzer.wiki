@@ -1,4 +1,4 @@
-# DVB-T Signal Test
+# DVB-T Signal Analyzer
 
 DVB-T mode monitors DVB-T OFDM synchronization and equalized constellation quality.
 

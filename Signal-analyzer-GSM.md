@@ -1,4 +1,4 @@
-# GSM Signal Test
+# GSM Signal Analyzer
 
 GSM mode detects downlink GSM control channels and decodes public cell information from SCH/BCCH when possible.
 

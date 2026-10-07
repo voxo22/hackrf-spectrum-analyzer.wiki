@@ -50,11 +50,13 @@ See also: [Trigger window](Trigger-window).
 
 ## Replay button
 
-The REPLAY button opens a recorded HSR, I/Q WAV or I/Q PCM file for replay.
+The REPLAY button opens a recorded HSR, I/Q WAV, raw PCM, or CU8 file for replay.
 
-HSR replay restores spectrum and waterfall data captured by the analyzer. HSR files do not contain I/Q samples, so they cannot be used for time-domain zoom, demodulation or signal testing.
+HSR replay restores spectrum and waterfall data captured by the analyzer. HSR files do not contain I/Q samples, so they cannot be used for time-domain zoom, demodulation or signal analysis.
 
-I/Q WAV and PCM replay can be used from any source, not only HackRF recordings. The file name should contain center frequency information in Hz or kHz, for example `433920kHz`, so the signal can be centered on frequency axis. Raw PCM file names should also contain bit depth and sample rate in Msps, delimited by underscores. Example: `433920kHz_16b_10.pcm` means 16-bit samples at 10 Msps. WAV files contain all the information in its header.
+I/Q WAV, PCM, and CU8 replay can be used from any source, not only HackRF recordings. Their filenames must contain the center frequency as the first standalone number. A standalone number starts the name or follows a space, underscore, or hyphen; digits attached to text identifiers, such as `g001`, are ignored. A number without a suffix is MHz; `M`, `k`, `MHz`, `kHz`, and `Hz` are accepted suffixes. Examples: `IQ_868.3_test.wav`, `g001_TCH_868.9M_14_250k.cu8`, and `radio-433920kHz.wav`.
+
+PCM and CU8 filenames must additionally end with the sample rate immediately before the extension. A plain value is Ms/s; suffix `k` means ks/s. Examples: `IQ_868.3_2.4.pcm` and `capture-868950kHz-1000k.cu8`. Raw samples are 8-bit unless `16b` occurs in the filename. WAV sample rate and bit depth are read from its mandatory header.
 
 During replay the frequency panel shows the recorded display range, recording date/time and progress. You can click the green replay progress bar to jump to another position in the file, or use PAUSE and STOP on the toolbar.
 

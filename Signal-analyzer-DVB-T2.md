@@ -1,4 +1,4 @@
-# DVB-T2 Signal Test
+# DVB-T2 Signal Analyzer
 
 DVB-T2 mode detects DVB-T2 OFDM, decodes P1/L1-pre signalling and, when available, L1-post / PLP information.
 
@@ -42,4 +42,4 @@ DVB-T2 mode detects DVB-T2 OFDM, decodes P1/L1-pre signalling and, when availabl
 
 ## CRC bars
 
-The DVB-T2 tester shows L1-pre and L1-post CRC success history. Green history means stable decoding; frequent failures usually mean low SNR, wrong channel bandwidth, multipath or overload.
+The DVB-T2 analyzer shows L1-pre and L1-post CRC success history. Green history means stable decoding; frequent failures usually mean low SNR, wrong channel bandwidth, multipath or overload.

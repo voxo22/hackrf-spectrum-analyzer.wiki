@@ -15,10 +15,10 @@
 * Spectrum delta frequency and amplitude measurement by CTRL + left mouse drag
 * Right mouse signal selection for I/Q analysis
 * Trigger event detection, logging and replay search
-* HSR, I/Q WAV and raw I/Q PCM replay support
-* Time-domain I/Q analyzer with demodulation, recording and signal quality testing
+* HSR, I/Q WAV, raw I/Q PCM and CU8 replay support
+* Time-domain I/Q analyzer with demodulation, recording and signal analysis
 * I/Q audio, video and filtered I/Q recording
-* Signal Quality Tester for Generic QAM, FM RDS, DAB, DVB-T/T2, GSM, UMTS, LTE and 5G NR
+* Signal Analyzer for Generic QAM, FM RDS, DAB, DVB-T/T2, GSM, UMTS, LTE, 5G NR, Wi-Fi and ISM 868
 * I/Q replay audio demodulation, burst detection and optional HackRF TX replay
 * Context help balloons for main analyzer, Trigger and I/Q analyzer controls
 * Adjustable amplitude and average chart offset

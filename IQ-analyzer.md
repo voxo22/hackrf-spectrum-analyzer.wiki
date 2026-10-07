@@ -4,7 +4,7 @@ The I/Q analyzer is used for time-domain analysis of a selected signal or replay
 
 The main time-domain display shows incoming I/Q samples or processed views of the selected channel.
 
-The live time-domain view is limited by HackRF bandwidth. In I/Q replay mode, the analyzer can use the full recorded bandwidth of the WAV/PCM file.
+The live time-domain view is limited by HackRF bandwidth. In I/Q replay mode, the analyzer can use the full recorded bandwidth of the WAV/PCM/CU8 file.
 
 The upper status row shows current time-view parameters and the RMS/PEAK level meter. The level meter is important when setting levels for I/Q recording or signal analysis. Avoid red peak levels, because clipped samples can damage later analysis.
 
@@ -40,7 +40,7 @@ Channel offset is relative to the receiver center frequency. It can be adjusted 
 
 DC offset avoidance moves the selected channel away from the center DC artifact. Low-IF shift is calculated automatically in Narrowband mode; in Wideband mode it can be adjusted manually up to half the bandwidth.
 
-Bandwidth defines the channel bandwidth used for filtering, demodulation, recordings and signal tests.
+Bandwidth defines the channel bandwidth used for filtering, demodulation, recordings and signal analysis.
 
 Output rate is the sample rate after channel filtering. It can reduce the amount of data and processing for recording or demodulation.
 
@@ -56,7 +56,7 @@ Output rate is the sample rate after channel filtering. It can reduce the amount
 
 Auto level automatically scales RMS signal level for a readable time-domain view.
 
-Use it carefully. Auto level does not affect level for the Signal Tester, but it does affect I/Q recording and demodulation, and it can clip peaks. Watch the RMS/PEAK level meter to avoid clipping.
+Use it carefully. Auto level does not affect level for the Signal Analyzer, but it does affect I/Q recording and demodulation, and it can clip peaks. Watch the RMS/PEAK level meter to avoid clipping.
 
 ## Recording and audio
 
@@ -64,7 +64,7 @@ Audio recording saves demodulated audio to a 16-bit, 48 kHz WAV file.
 
 Video recording records the I/Q analyzer window to video. MP4 can include demodulated audio. GIF is suitable only for short clips.
 
-I/Q recording saves filtered I/Q samples to a WAV/PCM-style I/Q file. Recorded I/Q files can be replayed later with the REPLAY button in the spectrum analyzer.
+I/Q recording saves filtered I/Q samples to a WAV/PCM-style I/Q file. Recorded WAV, PCM, and CU8 I/Q files can be replayed later with the REPLAY button in the spectrum analyzer.
 
 Note: AUTO LEVEL affects the level of recorded I/Q samples, so it should normally be disabled for proper I/Q recording.
 
@@ -78,10 +78,10 @@ Pre-trigger history controls how much signal before the trigger event is retaine
 
 Trigger level controls burst sensitivity. Lower values are more sensitive. The trigger level is displayed as an orange dashed line.
 
-## Signal testing
+## Signal analysis
 
-Signal mode selects the decoder or signal type used by the Signal Quality Tester.
+Signal analyzer mode selects the decoder or signal type used by the Signal Analyzer.
 
-The Signal Test button opens the Signal Quality Tester for the selected signal type.
+The **ANALYZE** button opens the Signal Analyzer for the selected signal type. While its window is open, the button changes to **SHOW** and brings that window to the foreground.
 
-See also: [Signal tester](Signal-tester).
+See also: [Signal analyzer](Signal-analyzer).

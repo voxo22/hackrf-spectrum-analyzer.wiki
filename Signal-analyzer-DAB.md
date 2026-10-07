@@ -1,4 +1,4 @@
-# DAB Signal Test
+# DAB Signal Analyzer
 
 DAB mode looks for a DAB Mode I OFDM signal and displays differential DQPSK constellation information.
 

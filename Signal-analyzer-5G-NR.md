@@ -1,4 +1,4 @@
-# 5G NR Signal Test
+# 5G NR Signal Analyzer
 
 5G NR mode searches for NR synchronization blocks, decodes PBCH/MIB and SIB1 when available, and estimates recent downlink air load.
 

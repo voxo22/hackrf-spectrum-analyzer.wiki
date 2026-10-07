@@ -1,4 +1,4 @@
-# LTE Signal Test
+# LTE Signal Analyzer
 
 LTE mode searches for LTE cells, decodes synchronization and broadcast information, and estimates recent downlink air load.
 

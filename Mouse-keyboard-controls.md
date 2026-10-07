@@ -11,9 +11,9 @@ If you use the same click and drag movement on the X-axis label area (the freque
 
 ## Signal selection and measurement
 
-Drag with the RIGHT mouse button in the spectrum chart to select a signal for time-domain I/Q analysis. The selected bandwidth is limited to the maximum bandwidth supported by HackRF in live mode. In I/Q replay mode, the selection can use the full recorded WAV/PCM bandwidth.
+Drag with the RIGHT mouse button in the spectrum chart to select a signal for time-domain I/Q analysis. The selected bandwidth is limited to the maximum bandwidth supported by HackRF in live mode. In I/Q replay mode, the selection can use the full recorded WAV/PCM/CU8 bandwidth.
 
-Double-click the RIGHT mouse button to select a 20 MHz bandwidth around the center frequency. In WAV/PCM replay mode, double-click selects the full replay bandwidth.
+Double-click the RIGHT mouse button to select a 20 MHz bandwidth around the center frequency. In WAV/PCM/CU8 replay mode, double-click selects the full replay bandwidth.
 
 Hold CTRL and drag with the LEFT mouse button to measure the difference between two points on the chart. The measurement shows both delta frequency on the X axis and delta amplitude on the Y axis.
 
