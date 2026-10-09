@@ -1,67 +1,112 @@
 # ISM 868 Signal Analyzer
 
-The `ISM 868` mode is a wide-band activity and protocol-acquisition view for the European
-863-870 MHz SRD band. It consumes the same IQ stream as the other Signal Analyzer modes and
-does not start a second SDR process.
+The **ISM 868** mode discovers and decodes short-range devices in the European 863-870 MHz
+band. It uses the I/Q stream already selected in the I/Q analyzer; it does not open another SDR
+device or start a second capture process.
 
-## Processing pipeline
+Select **ISM 868** under **Signal analyzer** and press **ANALYZE**. The table is session-scoped:
+closing the Signal Analyzer clears the collected devices, while repeated transmissions update the
+existing rows.
 
-1. A background Welch/FFT scan estimates the in-band noise floor and separates active emissions.
-2. Each emission is measured (frequency, occupied bandwidth, level in dBFS and SNR).
-3. Frequency plan and bandwidth produce a **candidate** protocol label.
-4. A protocol-specific PHY may promote a candidate only after synchronization and checksum validation.
-5. CRC-valid Wireless M-Bus observations are grouped by manufacturer and meter ID. A new meter
-   gets its own row; repeated C/T telegrams from the same meter update its count, RF values and
-   latest validated payload. Undecoded spectral candidates remain separate from meter rows.
+## Acquisition and protocol confirmation
 
-`candidate` is intentional: frequency alone cannot reliably distinguish all devices. For example,
-868.3 MHz can carry Wireless M-Bus S traffic as well as LoRa deployments.
+The analyzer first measures active emissions and estimates their center frequency, occupied
+bandwidth, dBFS level and SNR. Frequency, bandwidth and modulation can produce a protocol
+**candidate**, but do not by themselves prove the protocol. A plain candidate row can therefore
+represent interference or another device using similar RF parameters.
 
-## Current decoder coverage
+A protocol-specific name is used only after the corresponding synchronization and integrity checks
+succeed. The center-frequency DC spike is excluded from spectral detection, so the receiver's
+persistent zero-frequency artifact does not create a table row.
 
-- Wide-band discovery across the visible part of 863-870 MHz.
-- Candidate classification for Wireless M-Bus S, Wireless M-Bus C/T, LoRa EU868 channels,
-  the 869.4-869.65 MHz sub-band, and otherwise unknown `rtl_433`-style SRD traffic.
-- Native Wireless M-Bus C 100 kbit/s NRZ, T 100 kchip/s 3-of-6 and S 32.768 kchip/s
-  Manchester acquisition.
-- Wireless M-Bus S/C/T format A and C format B: sync/coding, all data-link block CRCs,
-  CRC removal, manufacturer, meter ID, version, device type, C/CI fields and the clean telegram
-  payload expected by the next decoder layer.
-- The table keeps the raw CRC-stripped telegram internally but does not display the hex blob. Link
-  fields have dedicated columns (`ID`, manufacturer, medium, version, C, CI, frame and security).
-- Standard TPL/ELL access numbers are tracked per manufacturer + meter ID. `Received` ignores the
-  same AC seen again in an overlapping IQ window; `Missed` uses modulo-256 AC gaps and `Tx/min`
-  uses those gaps, so reception loss does not artificially lower the estimated transmit rate.
-- The application layer is additive: the native PHY/link decoder remains authoritative and
-  wmbusmeters-compatible drivers supply only missing meter semantics. The first ported driver is
-  Techem `fhkvdataiii` (`TCH`, version `0x69/0x94`, type `0x80`), including current/previous HCA,
-  dates and room/radiator temperatures. Its output appears in `Driver` and `Decoded values`.
-- Recognized TPL security modes are shown as `clear`, `encrypted (mode N)` or
-  `protected/unknown`; proprietary layouts are never guessed to be clear unless a matching driver
-  actually parses them.
-- Continuous IQ history prevents short meter bursts from falling between UI analysis intervals.
-- The receiver accepts narrow 250 ks/s recordings as well as wider captures; supplied real-world
-  S and T WAV samples lock with valid CRCs. `WmbusProbe` runs the same decoder outside the GUI.
+For wide recordings, a background polyphase channelizer follows multiple narrow signals across the
+visible band. Continuous I/Q history prevents short packets from falling between GUI refreshes.
 
-The table says `RSSI`, but the value is currently **dBFS**, not dBm. Absolute RF power requires a
-HackRF gain/frequency calibration curve. LoRa labels remain candidates until a chirp/header/FEC/CRC
-decoder is added. W-MBus S/C/T have deterministic noisy-IQ and damaged-CRC regression tests plus
-real S/T IQ validation; additional meters remain useful for widening clock/deviation coverage.
+## Supported decoders
 
-## Upstream strategy
+### Wireless M-Bus
 
-- Use [rtl_433](https://github.com/merbanan/rtl_433) as a protocol and regression reference. Port
-  small, testable demodulator/decoder units into the existing Java IQ pipeline instead of launching
-  a competing SDR process.
-- Feed CRC-valid Wireless M-Bus telegram hex to
-  [wmbusmeters](https://github.com/wmbusmeters/wmbusmeters) for the large meter-driver, decryption and
-  semantic-value layer. The UI model already keeps the raw payload needed by such an adapter.
-- A standalone LoRa PHY such as
-  [LoraReceiverStandalone](https://github.com/mmmaly/LoraReceiverStandalone) is a useful algorithm
-  reference for chirp detection, deinterleaving, Hamming FEC and CRC, but its implementation should
-  be adapted to the analyzer's shared IQ stream and Java 8 constraints.
+* S mode at 32.768 kchip/s using Manchester coding.
+* C mode at 100 kbit/s using NRZ coding.
+* T mode at 100 kchip/s using 3-of-6 coding.
+* EN 13757 format A and format B, including synchronization, coding and validation of every
+  data-link CRC block.
+* Manufacturer, meter ID, device/medium, version, C, CI, access number, frame format and security
+  information.
+* Clear OMS DIF/VIF records for readings, dates, energy, volume, power, flow and temperatures.
+* Meter-specific support for Techem `fhkvdataiii`, Qundis/Siemens `qcaloric`, Apator
+  `apatoreitn`, Kamstrup heat/cooling meters, ista heat/HCA devices and LSE water/heat devices.
 
-## Useful capture setup
+Encrypted application data is identified but is not decrypted without the appropriate meter key.
+The RF/link-layer row can therefore be valid even when reading columns remain empty.
 
-To see the complete band in one IQ window, use a center near 866.5 MHz with at least 8 MS/s.
-A narrower recording is also valid; the status row reports the exact intersection currently visible.
+### LoRa and LoRaWAN
+
+The native LoRa receiver supports 125 kHz and 250 kHz bandwidths, spreading factors SF7-SF12,
+explicit PHY headers, coding-rate recovery and payload CRC validation when a CRC is present. A
+preamble lock may appear while the analyzer is still collecting the complete frame.
+
+For recognizable LoRaWAN frames, the table can show the message class, DevAddr or DevEUI-based
+identifier, FCnt, FCtrl, FPort and FOpts length. LoRaWAN MIC verification and application-payload
+decryption require session keys and are not performed.
+
+### Other supported devices
+
+* Fine Offset WH65B-compatible weather-station packets, with CRC/checksum validation and columns
+  for temperature, humidity, wind, rain, UV/UVI, light and battery state.
+* Renault TPMS packets, with sensor ID, tyre pressure, temperature and CRC validation.
+* Automotive key-fob-like FSK/biphase bursts. This is a waveform classification only; rolling-code
+  payloads are not interpreted and the row remains a candidate.
+* Other unknown SRD, FSK, OOK and LoRa-like emissions remain candidate rows with RF diagnostics.
+
+## Table columns and counters
+
+The left side identifies the signal or device: frequency, meter/device ID, manufacturer, protocol,
+medium, Wireless M-Bus link fields, security and application driver. Reading and environmental
+columns follow, then the common RF/statistics columns.
+
+* **RSSI** - relative input level in dBFS, not calibrated dBm.
+* **SNR** - estimated signal-to-noise ratio in the captured I/Q stream.
+* **Received** - distinct observations assigned to the row. Repeated analysis of the same overlapping
+  Wireless M-Bus telegram is suppressed by access number or payload timing.
+* **Missed** - Wireless M-Bus telegrams inferred from gaps in the modulo-256 access number.
+* **Tx period** - average interval between observations. It is calculated after at least two received
+  events for decoded devices as well as unidentified frequency/protocol rows. Wireless M-Bus access
+  number gaps are included, so a missed reception does not make the transmitter look slower.
+* **CRC** - `OK` means the decoder's frame integrity check succeeded. Candidate rows show `--`.
+* **Last seen** - elapsed wall-clock time since the latest row insertion or update. During WAV replay
+  it deliberately does not use the recording's original timestamp.
+
+The default sort is ascending frequency. Click a column heading to change sorting and drag headings
+or their edges to rearrange and resize columns. Column order, widths and sorting are saved under the
+`ism868.table.*` keys in `hackrf-iq-analyzer.ini` and restored the next time the analyzer opens.
+
+## Row colors, updates and tracking
+
+Confirmed protocols and common manufacturers have different background tints. LoRa is blue;
+Techem T mode is red and Techem C mode is orange. Qundis, Kamstrup, Apator and ista rows have their
+own manufacturer colors.
+
+Every existing row briefly flashes neutral gray for 300 ms when a distinct new observation updates
+it. Click a row to highlight it with a light `#eeeeee` background and black text. The highlight is
+persistent across table refreshes and sorting; a subsequent update of that tracked row also plays a
+chime. The message below the table summarizes this behavior.
+
+## Capture setup
+
+To see the complete band in one recording, use a center near **866.5 MHz** and at least **8 MS/s**.
+Narrower live channels and recordings are also valid; the status line reports the exact portion of
+863-870 MHz currently visible. A signal must fall inside that visible interval to be detected.
+
+Use enough gain for a clear SNR without clipping the I/Q samples. The displayed power is dBFS and
+cannot be interpreted as absolute RF power until the receiver, gain and frequency response are
+calibrated.
+
+## Interpretation notes
+
+* A row labelled `candidate` is not a decoded protocol frame.
+* A valid Wireless M-Bus or LoRa PHY frame does not imply that encrypted application data can be
+  read.
+* Several devices may share one nominal frequency; decoded IDs keep their rows separate.
+* Very short, weak or partially captured packets may be measured as RF activity without reaching a
+  protocol decoder.

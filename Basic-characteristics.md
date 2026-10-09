@@ -102,12 +102,12 @@ These signal-analysis modes are available from the I/Q analyzer.
 * DAB
 * DVB-T 8 MHz
 * DVB-T2 8 MHz
+* ISM 868
 * GSM 2G
 * UMTS 3G
 * LTE 4G
 * NR 5G
 * Wi-Fi
-* ISM 868
 
 See also: [Signal analyzer](Signal-analyzer).
 
