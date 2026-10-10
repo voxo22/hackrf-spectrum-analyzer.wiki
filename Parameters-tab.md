@@ -3,20 +3,20 @@
 
 **The RESET PARAMS button** restores the main spectrum analyzer to typical defaults. Useful if you have changed many settings and want to start over.
 
-`* Frequency range: 920 - 960 MHz`
-`* RBW: 50 kHz`
-`* Combined gain: 52 dB`
-`* Frequency shift: 0 MHz`
-`* Peak trace: enabled`
-`* Max hold trace: enabled`
-`* Waterfall: enabled`
-`* Waterfall palette: start -110 dB, length 65 dB`
-`* Waterfall speed: 4`
-`* Video area: SPECTR`
-`* Video format: GIF`
-`* Video resolution: 540p`
-`* Video frame rate: 15 fps`
-`* STATS interval: SEC`
+> * Frequency range: 920 - 960 MHz
+> * RBW: 50 kHz
+> * Combined gain: 52 dB
+> * Frequency shift: 0 MHz
+> * Peak trace: enabled
+> * Max hold trace: enabled
+> * Waterfall: enabled
+> * Waterfall palette: start -110 dB, length 65 dB
+> * Waterfall speed: 4
+> * Video area: SPECTR
+> * Video format: GIF
+> * Video resolution: 540p
+> * Video frame rate: 15 fps
+> * STATS interval: SEC
 
 Note: This button resets last used values from previous session.
 
