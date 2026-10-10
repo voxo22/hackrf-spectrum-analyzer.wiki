@@ -1,5 +1,11 @@
-### Spline
+### RESET PARAMS button
 <img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/params_tab.jpg" align="right">
+
+This button restores the main spectrum analyzer parameters to their default/preset values. Useful if you have changed many settings and want to start over.
+
+Note: This button resets last used values from previous session.
+
+### Spline
 
 **Spline checkbox** turns on visual improvement of the style of thin trace lines, but consumes more CPU power.
 
