@@ -1,4 +1,5 @@
 The I/Q analyzer is used for time-domain analysis of a selected signal or replayed I/Q recording. It can show raw I/Q samples, envelope, deviation, trigger state, burst activity and the selected channel spectrum.
+You can navigate into I/Q analyzer screen by dragging with RIGHT mouse button or by double click the RIGHT mouse button from spectrum analyzer (red highlight). **Spectrum analyzer has to be in the LIVE capture mode, or in WAV/PCM/CU8 REPLAY mode.**
 
 ## Time-domain display
 
