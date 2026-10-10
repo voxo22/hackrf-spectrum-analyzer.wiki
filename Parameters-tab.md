@@ -1,14 +1,15 @@
-### Datestamp
+### Spline
+<img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/params_tab.jpg" align="right">
 
-The Datestamp checkbox enables the display of a current or recorded date and time in the upper left corner of the spectral chart. If you are making a VIDEO recording of the spectrum, the timestamp will be part of it.
+**Spline checkbox** turns on visual improvement of the style of thin trace lines, but consumes more CPU power.
 
 ### Lines Thickness
 
-You can choose different line thicknesses for the traces. Thicker lines can be useful if you are recording VIDEO in MP4 format.
+You can choose different line thicknesses for the traces. Thicker lines can be useful in MP4 format VIDEO recordings.
 
 ### Peak Fallout Time
 
-In the case of analyzing short amplitude pulses, various hold methods can be applied to the PEAK trace. While the increase in amplitude is recorded immediately (similar to REALTIME), the PEAK trace holds its position on the chart for a certain time. PEAK fallout time determines how long in seconds the peak amplitude will fall to its "minimum" until another pulse at the same frequency arrives. In practice, this means that the PEAK trace is constantly "falling", this parameter determines how fast.
+In the case of analyzing short amplitude pulses, various hold methods can be applied to the PEAK trace. While the increase in amplitude is recorded immediately (similar to REALTIME), the PEAK trace holds its position on the chart for a certain time. PEAK fallout time determines how long in seconds the peak amplitude will "fall" to its minimum, until another pulse at the same frequency arrives. In practice, this means that the PEAK trace is constantly "falling", this parameter determines how fast.
 
 Note: This parameter is only displayed if the PEAK trace is displayed.
 
@@ -20,7 +21,7 @@ Note: This parameter is only displayed if the PEAK trace is displayed.
 
 ### Peak Hold Time
 
-In the case of short-amplitude pulse analysis, various holding methods can be used for the PEAK trace. While the increase in amplitude is recorded immediately (similar to REALTIME), the PEAK trace will hold its position in the graph for a certain time. Peak hold time is the time during which the trace will hold its maximum PEAK value (it will not gradually fall). If you set this parameter to a value greater than 0, the PEAK will be held for a given number of seconds. This is ideal, for example, if you want to make a DATA record and set a second or minute periodicity. In the case of a second, set Peak hold time to 1, so you will have the MAX of all amplitudes be held for every second, which will then be saved in the data file. In the case of a minute periodicity, set Peak hold time to 60, this MAX value will be held for a whole minute. However, during this time, an amplitude can always arrive at a certain frequency that will raise the PEAK trace. However, it will always be held for a given number of seconds.
+**Peak hold time** is the time during which the trace will hold its maximum PEAK value (it will not gradually "fall"). If you set this parameter to a value greater than 0, the PEAK will be held for a given number of seconds. This is useful, for example, in STATS logging while setting a second or minute interval. If you want to log STATS using second period, set Peak hold time to 1, so the the MAX value will be held for a second. If you want to log STATS using minute period, set Peak hold time to 60, so the MAX value will be held for a whole minute. However, during this time the PEAK trace can raise. It always be held for a given number of seconds.
 
 Note: This parameter is only displayed if the PEAK trace is displayed.
 
