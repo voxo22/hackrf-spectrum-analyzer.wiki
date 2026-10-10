@@ -11,15 +11,23 @@ If you use the same click and drag movement on the X-axis label area (the freque
 
 ## Signal selection and measurement
 
-Drag with the RIGHT mouse button in the spectrum chart to select a signal for time-domain I/Q analysis. The selected bandwidth is limited to the maximum bandwidth supported by HackRF in live mode. In I/Q replay mode, the selection can use the full recorded WAV/PCM/CU8 bandwidth.
+**Drag with the LEFT mouse button** in the spectrum chart to select a range for zoom-in. You cannot zoom in HSR replay mode.
 
-Double-click the RIGHT mouse button to select a 20 MHz bandwidth around the center frequency. In WAV/PCM/CU8 replay mode, double-click selects the full replay bandwidth.
+![blue_highlight](https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/blue_highlight.jpg)
 
-Hold CTRL and drag with the LEFT mouse button to measure the difference between two points on the chart. The measurement shows both delta frequency on the X axis and delta amplitude on the Y axis.
+**Drag with the RIGHT mouse button** in the spectrum chart to select a signal for time-domain I/Q analysis. The selected bandwidth is limited to the maximum bandwidth supported by HackRF in live mode (20 MS/s). In I/Q replay mode, the selection can use the full recorded WAV/PCM/CU8 bandwidth.
 
-Hold SHIFT while dragging with the LEFT or RIGHT mouse button to select or zoom from the signal center frequency.
+![red_highlight](https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/red_highlight.jpg)
 
-Hold ALT while dragging to bypass automatic snapping to rounded frequency values or compressed range boundaries.
+**Double-click the RIGHT mouse button** to select a 20 MHz bandwidth around the center frequency. In WAV/PCM/CU8 replay mode, double-click selects the full replay bandwidth.
+
+**Hold CTRL and drag with the LEFT mouse button** to measure the difference between two points on the chart. The measurement shows both delta frequency on the X axis and delta amplitude on the Y axis.
+
+![mouse_measure](https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/mouse_cross_measure.jpg)
+
+**Hold SHIFT while dragging with the LEFT or RIGHT mouse button** to make selection from the signal center frequency.
+
+**Hold ALT while dragging** to bypass automatic snapping to rounded frequency values or compressed range boundaries.
 
 ## Mouse wheel
 The wheel allows you to make very fast zoom-ins/zoom-outs of the graph details. Moving the wheel forward zooms in on the graph and sets the frequency center where the mouse cross was placed. Moving the wheel backward zooms out on the graph, while the frequency center remains the same. Using the mouse wheel sets the new lower and upper frequency limits and sets the optimal resolution bandwidth (RBW). You can adjust this later as needed at any time.
