@@ -1,7 +1,22 @@
 ### RESET PARAMS button
 <img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/params_tab.jpg" align="right">
 
-This button restores the main spectrum analyzer parameters to their default/preset values. Useful if you have changed many settings and want to start over.
+**The RESET PARAMS button** restores the main spectrum analyzer to typical defaults. Useful if you have changed many settings and want to start over.
+
+`* Frequency range: 920 - 960 MHz`
+`* RBW: 50 kHz`
+`* Combined gain: 52 dB`
+`* Frequency shift: 0 MHz`
+`* Peak trace: enabled`
+`* Max hold trace: enabled`
+`* Waterfall: enabled`
+`* Waterfall palette: start -110 dB, length 65 dB`
+`* Waterfall speed: 4`
+`* Video area: SPECTR`
+`* Video format: GIF`
+`* Video resolution: 540p`
+`* Video frame rate: 15 fps`
+`* STATS interval: SEC`
 
 Note: This button resets last used values from previous session.
 
@@ -34,6 +49,12 @@ Note: This parameter is only displayed if the PEAK trace is displayed.
 If you want to log STATS using second period, set Peak hold time to 1, so the the MAX value will be held for a second. If you want to log STATS using minute period, set Peak hold time to 60, so the MAX value will be held for a whole minute. However, during this time the PEAK trace can raise, but it will not fall. It always be held for a given number of seconds.
 
 Note: This parameter is only displayed if the PEAK trace is displayed.
+
+### Marker count
+
+You can choose from 1 to 5 PEAK trace and MAX HOLD markers.
+
+Note: This parameter is only displayed if the MARKER PEAK or MARKER MAX HOLD checkbox on the SWEEP tab is checked.
 
 ### Persistent Decay Rate
 
