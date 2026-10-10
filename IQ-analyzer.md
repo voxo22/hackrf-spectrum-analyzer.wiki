@@ -1,5 +1,6 @@
 The I/Q analyzer is used for time-domain analysis of a selected signal or replayed I/Q recording. It can show raw I/Q samples, envelope, deviation, trigger state, burst activity and the selected channel spectrum.
-You can navigate into I/Q analyzer screen by dragging with RIGHT mouse button or by double click the RIGHT mouse button from spectrum analyzer (red highlight). **Spectrum analyzer has to be in the LIVE capture mode, or in WAV/PCM/CU8 REPLAY mode.**
+
+You can navigate into I/Q analyzer screen **by dragging with RIGHT mouse button** or **by double click the RIGHT mouse button** from spectrum analyzer (red highlight). **Spectrum analyzer has to be in the LIVE capture mode, or in WAV/PCM/CU8 REPLAY mode.**
 
 ## Time-domain display
 
@@ -77,9 +78,9 @@ Use it carefully. Auto level does not affect level for the Signal Analyzer, but 
 
 ## Recording and audio
 
-**AUDIO recording button** saves demodulated audio to a 16-bit, 48 kHz WAV file. The file is saved to the root folder.
+**AUDIO REC button** saves demodulated audio to a 16-bit, 48 kHz WAV file. The file is saved to the root folder.
 
-**VIDEO recording button** records the I/Q analyzer window to video. MP4 can include demodulated audio. GIF is suitable only for short clips. The file is saved to the root folder.
+**VIDEO REC button** records the I/Q analyzer window to video. MP4 can include demodulated audio. GIF is suitable only for short clips. The file is saved to the root folder.
 
 **IQ REC button** saves filtered I/Q samples to a WAV/PCM-style I/Q file. Recorded WAV, PCM, and CU8 I/Q files can be replayed later with the REPLAY button in the spectrum analyzer. The file is saved to the root folder.
 
