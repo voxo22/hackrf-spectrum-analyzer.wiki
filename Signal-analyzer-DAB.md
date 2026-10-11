@@ -1,5 +1,3 @@
-# DAB Analyzer
-
 DAB mode looks for a DAB Mode I OFDM signal and displays differential DQPSK constellation information.
 
 <img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/DAB_analyzer.jpg">
