@@ -1,4 +1,10 @@
-FM RDS mode decodes the 57 kHz **Radio Data System** subcarrier from a broadcast FM signal.
+**FM RDS (Radio Data System)** is a system that enables the transmission of digital information alongside conventional analogue FM radio broadcasts. It allows radio stations to provide additional data to compatible receivers without significantly affecting the audio signal.
+
+RDS was developed to improve the functionality and usability of FM radio broadcasting by providing information about radio stations, programmes, and alternative transmission frequencies.
+
+Typical bandwidth of FM radio channel with RDS subcarrier is **150 kHz**.
+
+FM RDS analyzer decodes the 57 kHz RDS subcarrier from a broadcast FM signal.
 
 <img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/FM_RDS_analyzer.jpg">
 
