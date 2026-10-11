@@ -1,4 +1,10 @@
-DAB (Digital Audio Broadcasting) mode looks for a DAB Mode I OFDM signal and displays differential DQPSK constellation information.
+**DAB (Digital Audio Broadcasting)** is a digital radio broadcasting standard designed to transmit audio programmes and associated data using terrestrial radio transmitters. It was developed as an alternative to traditional analogue FM broadcasting, offering more efficient use of the radio spectrum and additional features for broadcasters and listeners.
+
+DAB allows multiple radio stations to be transmitted together within a single frequency block, known as a multiplex. Listeners can receive these services using a compatible DAB receiver and an appropriate antenna.
+
+Typical bandwidth used by DAB channel is **1.536 MHz**.
+
+DAB analyzer looks for a DAB Mode I OFDM signal and displays differential DQPSK constellation information.
 
 <img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/DAB_analyzer.jpg">
 
