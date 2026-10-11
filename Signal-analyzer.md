@@ -29,7 +29,9 @@ Most modes show the tuned center frequency, I/Q sample rate, RMS level and peak 
 
 ## Quality colors
 
-**Green** normally means good lock or valid decoding. **Yellow** means marginal or weak lock. **Red** means the selected signal, bandwidth, gain or tuning probably needs adjustment.
+* **Green** normally means good lock or valid decoding.
+* **Yellow** means marginal or weak lock.
+* **Red** means the selected signal, bandwidth, gain or tuning probably needs adjustment.
 
 The exact quality percentage is mode-specific. It usually combines synchronization confidence, pilot/reference quality, error checks and signal level.
 
