@@ -2,6 +2,8 @@
 
 DVB-T enables the transmission of multiple television and radio services within a single frequency channel. It provides improved spectrum efficiency, supports better picture and sound quality, and allows broadcasters to transmit additional information alongside audiovisual content.
 
+Typical bandwidth used by DVB-T channel is **8 MHz**.
+
 DVB-T analyzer monitors DVB-T OFDM synchronization and equalized constellation quality.
 
 <img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/DVB-T_analyzer.jpg">
