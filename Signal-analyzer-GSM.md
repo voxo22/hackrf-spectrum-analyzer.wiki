@@ -1,4 +1,4 @@
-**GSM 2G (Global System for Mobile Communications)** is a second-generation digital cellular communication standard developed to replace first-generation (1G) analogue mobile networks. It was introduced in the early 1990s and became one of the most widely adopted mobile communication standards worldwide.
+**2G GSM (Global System for Mobile Communications)** is a second-generation digital cellular communication standard developed to replace first-generation (1G) analogue mobile networks. It was introduced in the early 1990s and became one of the most widely adopted mobile communication standards worldwide.
 GSM enables mobile devices to communicate with cellular base stations to provide voice calls, text messaging (SMS), and basic data transmission. It introduced digital voice encoding, subscriber identity modules (SIM cards), and improved network security compared with analogue cellular systems.
 
 Typical bandwidth of GSM downlink channel is **200 kHz**.
