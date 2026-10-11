@@ -1,8 +1,14 @@
-# Wi-Fi Signal Analyzer
+**Wi-Fi (WLAN)** is a wireless communication technology based on the IEEE 802.11 family of standards. It enables devices such as smartphones, laptops, tablets, and IoT devices to connect to local area networks (LANs) and access the internet without physical cables. Wi-Fi operates mainly in the 2.4 GHz, 5 GHz, and 6 GHz frequency bands, depending on the standard, country, and device capabilities.
 
-Wi-Fi mode analyzes legacy 802.11 DSSS and OFDM signals in the selected I/Q channel. It collects access points from Beacon and Probe Response frames and probing clients from Probe Request frames. Only frames with a valid MAC FCS are added to the session tables.
+Typical bandwidths of Wi-Fi channel are **20, 40, 80, or 160 MHz**. Some Wi-Fi 7 devices also support **320 MHz** channels in the 6 GHz band.
 
-Select the Wi-Fi channel in the I/Q analyzer, choose **Wi-Fi** under **Signal analyzer**, and press **ANALYZE**. The analyzer keeps the captured AP/client list for the current window session. Purple rows identify probing clients.
+**Note:** HackRF supports only 20 MHz bandwidth. It can be used for experimental Wi-Fi signal analysis and partial decoding, even when the Wi-Fi channel bandwidth exceeds its maximum instantaneous bandwidth. However, the ability to decode a signal depends on which part of the transmission is captured and which information is required. This may be sufficient to observe certain signal characteristics, but it does not guarantee successful decoding of complete Wi-Fi frames.
+
+Wi-Fi analyzer analyzes legacy 802.11 DSSS and OFDM signals in the selected I/Q channel. It collects access points from Beacon and Probe Response frames and probing clients from Probe Request frames. Only frames with a valid MAC FCS are added to the session tables.
+
+The analyzer keeps the captured AP/client list for the current window session. Purple rows identify probing clients.
+
+<img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/Wi-Fi_analyzer.jpg">
 
 ## Channel status
 
@@ -40,6 +46,8 @@ The main table groups access points by BSSID and probing clients by source MAC a
 Select a row and press **AP / CLIENT DETAILS** for a parameter-by-parameter explanation. AP details include advertised capabilities, security, QBSS load, TSF timing, decoded-frame statistics and RF-quality estimates. Client details include requested SSIDs, randomized/local-address indication, advertised capabilities, WPS identity and recent Probe Request activity.
 
 The **COPY DATA** button creates a stable TSV snapshot for use in a spreadsheet or diagnostic report.
+
+<img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/Wi-Fi_analyzer_2.jpg">
 
 ## Interpretation notes
 
