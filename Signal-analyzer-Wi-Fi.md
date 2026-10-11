@@ -6,7 +6,7 @@ Typical bandwidths of Wi-Fi channel are **20, 40, 80, or 160 MHz**. Some Wi-Fi 7
 
 Wi-Fi analyzer analyzes legacy 802.11 DSSS and OFDM signals in the selected I/Q channel. It collects access points from Beacon and Probe Response frames and probing clients from Probe Request frames. Only frames with a valid MAC FCS are added to the session tables.
 
-The analyzer keeps the captured AP/client list for the current window session. Purple rows identify probing clients.
+The analyzer keeps the captured Access Points (AP)/client list for the current window session. Client is any device, that can communicate with Access Point. Purple rows identify probing clients.
 
 <img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/Wi-Fi_analyzer.jpg">
 
@@ -30,7 +30,7 @@ The main table groups access points by BSSID and probing clients by source MAC a
 * **SSID / requested SSID** - network name advertised by an AP, or names requested by a client. `<any network>` denotes a wildcard scan.
 * **BSSID / client MAC** - address used to group the row.
 * **RSSI** - received level of the latest decoded frame in dBFS. It is not calibrated dBm.
-* **Role** - `AP` or `Client`.
+* **Role** - `Access Point (AP)` or `Client`.
 * **PHY / Standards** - decoded physical layer and generations inferred from advertised capabilities.
 * **Max advertised PHY** - theoretical advertised capability, not measured throughput.
 * **Channel / width** - advertised operating channel and channel-width information.
