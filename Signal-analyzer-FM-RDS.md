@@ -1,5 +1,3 @@
-# FM RDS Signal Analyzer
-
 FM RDS mode decodes the 57 kHz **Radio Data System** subcarrier from a broadcast FM signal.
 
 <img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/FM_RDS_analyzer.jpg">
