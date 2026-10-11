@@ -1,12 +1,19 @@
-# ISM 868 Signal Analyzer
+**ISM 868 MHz** refers to the use of the 868 MHz frequency range for applications associated with the ISM (Industrial, Scientific and Medical) radio bands and related short-range wireless communication systems. In Europe, the 868 MHz range is widely used for low-power wireless devices, remote monitoring, telemetry, and Internet of Things (IoT) applications.
 
-The **ISM 868** mode discovers and decodes short-range devices in the European 863-870 MHz
-band. It uses the I/Q stream already selected in the I/Q analyzer; it does not open another SDR
-device or start a second capture process.
+Unlike conventional radio broadcasting systems, wireless systems operating around 868 MHz are typically designed to transmit small amounts of data between devices. The specific frequencies, permitted transmit power, duty cycle, and access requirements depend on the applicable European regulations and the particular sub-band being used.
 
-Select **ISM 868** under **Signal analyzer** and press **ANALYZE**. The table is session-scoped:
-closing the Signal Analyzer clears the collected devices, while repeated transmissions update the
-existing rows.
+### Common applications
+
+* Smart metering: Remote reading of electricity, gas, and water meters.
+* Home automation: Wireless sensors, switches, alarms, and control systems.
+* Internet of Things (IoT): Communication between connected devices and gateways.
+* Industrial monitoring: Transmission of sensor measurements and equipment status.
+* Remote control and telemetry: Monitoring and controlling devices over a wireless link.
+* Smart agriculture: Wireless monitoring of soil moisture, temperature, and environmental conditions.
+
+The ISM 868 analyzer discovers and decodes short-range devices in the 863-870 MHz band.
+
+<img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/ISM868_analyzer.jpg">
 
 ## Acquisition and protocol confirmation
 
@@ -34,8 +41,7 @@ visible band. Continuous I/Q history prevents short packets from falling between
 * Manufacturer, meter ID, device/medium, version, C, CI, access number, frame format and security
   information.
 * Clear OMS DIF/VIF records for readings, dates, energy, volume, power, flow and temperatures.
-* Meter-specific support for Techem `fhkvdataiii`, Qundis/Siemens `qcaloric`, Apator
-  `apatoreitn`, Kamstrup heat/cooling meters, ista heat/HCA devices and LSE water/heat devices.
+* Meter-specific support for Techem, Qundis/Siemens, Apator, Kamstrup heat/cooling meters, Ista heat/HCA devices and LSE water/heat devices.
 
 Encrypted application data is identified but is not decrypted without the appropriate meter key.
 The RF/link-layer row can therefore be valid even when reading columns remain empty.
@@ -50,7 +56,7 @@ For recognizable LoRaWAN frames, the table can show the message class, DevAddr o
 identifier, FCnt, FCtrl, FPort and FOpts length. LoRaWAN MIC verification and application-payload
 decryption require session keys and are not performed.
 
-### Other supported devices
+### Other supported devices for now:
 
 * Fine Offset WH65B-compatible weather-station packets, with CRC/checksum validation and columns
   for temperature, humidity, wind, rain, UV/UVI, light and battery state.
@@ -88,7 +94,7 @@ Techem T mode is red and Techem C mode is orange. Qundis, Kamstrup, Apator and i
 own manufacturer colors.
 
 Every existing row briefly flashes neutral gray for 300 ms when a distinct new observation updates
-it. Click a row to highlight it with a light `#eeeeee` background and black text. The highlight is
+it. Click a row to highlight it with a light background and black text. The highlight is
 persistent across table refreshes and sorting; a subsequent update of that tracked row also plays a
 chime. The message below the table summarizes this behavior.
 
