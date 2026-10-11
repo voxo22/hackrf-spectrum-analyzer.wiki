@@ -24,6 +24,20 @@ LTE analyzer searches for LTE cells, decodes synchronization and broadcast infor
 * **MIB** - Master Information Block status.
 * **SIB1** - System Information Block 1 status.
 
+## Decode breadcrumb
+
+The session status panel may show MIB, SIB1 CFI, PDCCH, DCI, PDSCH, TB CRC and ASN.1 steps.
+
+* **CFI** - Control Format Indicator.
+* **PDCCH** - Physical Downlink Control Channel.
+* **DCI** - Downlink Control Information.
+* **PDSCH** - Physical Downlink Shared Channel.
+* **TB** - Transport Block.
+* **CCE** - Control Channel Element.
+* **MCS** - Modulation and Coding Scheme.
+* **RV** - Redundancy Version.
+* **ASN.1** - protocol data structure encoding used by system information.
+
 ## System details
 
 <img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/LTE_analyzer_2.jpg">
@@ -60,20 +74,6 @@ LTE analyzer searches for LTE cells, decodes synchronization and broadcast infor
 * **Serving-low threshold** - threshold for leaving a low-priority serving frequency.
 * **Hysteresis** - margin that reduces repeated reselection between similar cells.
 * **Reselection timer** - condition must persist for this interval before reselection.
-
-## Decode breadcrumb
-
-The session status panel may show MIB, SIB1 CFI, PDCCH, DCI, PDSCH, TB CRC and ASN.1 steps.
-
-* **CFI** - Control Format Indicator.
-* **PDCCH** - Physical Downlink Control Channel.
-* **DCI** - Downlink Control Information.
-* **PDSCH** - Physical Downlink Shared Channel.
-* **TB** - Transport Block.
-* **CCE** - Control Channel Element.
-* **MCS** - Modulation and Coding Scheme.
-* **RV** - Redundancy Version.
-* **ASN.1** - protocol data structure encoding used by system information.
 
 ## Air load
 
