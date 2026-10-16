@@ -107,6 +107,7 @@ These signal-analysis modes are available from the I/Q analyzer.
 * UMTS 3G
 * LTE 4G
 * NR 5G
+* Bluetooth
 * Wi-Fi
 
 See also: [Signal analyzer](Signal-analyzer).

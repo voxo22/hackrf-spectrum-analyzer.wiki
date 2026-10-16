@@ -28,5 +28,6 @@
     * [3G UMTS downlink analyzer](Signal-analyzer-UMTS)
     * [4G LTE downlink analyzer](Signal-analyzer-LTE)
     * [5G NR downlink analyzer](Signal-analyzer-5G-NR)
+    * [Bluetooth analyzer](Signal-analyzer-Bluetooth)
     * [Wi-Fi analyzer](Signal-analyzer-Wi-Fi)
 ## Troubleshooting
