@@ -1,4 +1,8 @@
-The **Bluetooth analyzer** processes the same I/Q stream that is visible in the I/Q analyzer. It works with both live HackRF input and I/Q WAV replay and never retunes the receiver. It can only decode channels that fall sufficiently inside the current I/Q passband.
+**Bluetooth** is a wireless communication technology used for short-range data exchange between devices. It operates in the 2.4 GHz frequency band and is commonly used in headphones, speakers, smartphones, and other short-distance connection electronic devices.
+
+**Bluetooth Low Energy (BLE)** is a power-efficient version of Bluetooth designed for devices that require low energy consumption. It is ideal for battery-powered devices such as sensors, smartwatches, fitness trackers, and IoT applications. BLE enables wireless communication while significantly extending battery life.
+
+The **Bluetooth analyzer** can only decode channels that fall sufficiently inside the current I/Q passband.
 
 ## BLE and Classic support
 
