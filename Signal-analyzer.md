@@ -14,6 +14,7 @@ The analyzer itself does not use context help inside the application. The indivi
 * [UMTS 3G downlink analyzer](Signal-analyzer-UMTS) - UMTS CPICH/BCH/SIB/PCH acquisition and code-domain load estimate.
 * [LTE 4G downlink analyzer](Signal-analyzer-LTE) - LTE cell search, MIB/SIB decoding and air-load estimate.
 * [5G NR downlink analyzer](Signal-analyzer-5G-NR) - NR SSB/PBCH/SIB1 acquisition and air-load estimate.
+* [GPS L1 analyzer](Signal-analyzer-GPS-L1) - GPS L1 C/A acquisition, satellite navigation data and position.
 * [Bluetooth analyzer](Signal-analyzer-Bluetooth) - CRC-valid Bluetooth LE advertising packets and session device inventory from the current I/Q passband.
 * [Wi-Fi analyzer](Signal-analyzer-Wi-Fi) - 802.11 DSSS/OFDM acquisition, AP/client details and channel observations.
 
