@@ -1,5 +1,3 @@
-# GNSS L1 analyzer
-
 The **GNSS L1 analyzer** receives and decodes three civil navigation signals that share the **1575.420 MHz** carrier:
 
 * **GPS L1 C/A**
@@ -9,6 +7,8 @@ The **GNSS L1 analyzer** receives and decodes three civil navigation signals tha
 The three receivers are deliberately independent. Select one with the **GPS**, **Galileo**, or **BeiDou** radio button in the analyzer window; GPS is selected by default. Only the selected receiver performs acquisition, tracking, navigation decoding and position calculation, so an unused decoder does not consume processing time or affect the result of another system. The current implementation does not combine measurements from different constellations into a mixed fix.
 
 GLONASS is not part of this analyzer. Its L1 service does not use the common 1575.420 MHz carrier covered by this mode.
+
+<img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/GNSS_analyzer.jpg">
 
 ## Supported decoding
 
