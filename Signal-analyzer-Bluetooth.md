@@ -4,6 +4,8 @@
 
 The **Bluetooth analyzer** can only decode channels that fall sufficiently inside the current I/Q passband.
 
+<img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/BR-BLE_analyzer.jpg">
+
 ## BLE and Classic support
 
 For Bluetooth LE, the analyzer decodes CRC-valid primary-channel advertising on channels 37 (2402 MHz), 38 (2426 MHz), and 39 (2480 MHz). It supports legacy advertising, scan, response, directed, connection-request, and extended-advertising PDUs. Extended advertising headers, including AUX channel pointers and PHY, can activate an in-passband auxiliary advertising decoder for LE 1M, LE 2M, or LE Coded packets.
