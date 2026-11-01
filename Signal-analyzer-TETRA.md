@@ -2,13 +2,7 @@
 
 The decoder detects downlink bursts, synchronizes to the cell, decodes CRC-verified public system information, SDS messages and visible call-control signalling. It does not decode voice audio and it does not monitor the mobile-station uplink.
 
-## Starting the analyzer
-
-1. In the I/Q Analyzer, select and center one TETRA downlink carrier.
-2. Open the Signal Analyzer and select **TETRA**.
-3. Use a complex I/Q sample rate of at least **36 kS/s**. A centered signal and a sufficiently clean recording improve synchronization and CRC decoding; a small frequency error is corrected by the decoder.
-
-The analyzer can be used with a live receiver or an I/Q recording. Only the channel currently selected in the I/Q Analyzer is decoded.
+<img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/TETRA_analyzer_1.jpg">
 
 ## Acquisition information
 
@@ -34,6 +28,22 @@ The upper block summarizes synchronization and the serving cell:
 * **fragments start/end** - observed starts and completions of fragmented MAC messages.
 * **D-SDS-DATA** - decoded downlink Short Data Service messages.
 
+## VOICE CALLS
+
+This tab derives call events from visible downlink **CMCE** (Circuit Mode Control Entity) signalling. It indicates that a call is being established, is active or has ended; it does not decode or play the speech.
+
+* **State** - `SETUP`, `ACTIVE` or `ENDED`.
+* **Activity** - observed transmitter state such as `TRANSMITTING`, `OTHER TALKER`, `QUEUED`, `IDLE`, `WAIT` or `INTERRUPTED`.
+* **Call ID** - signalling identifier used to join events belonging to the same call.
+* **Called SSI / address** - called group, subscriber or other destination address.
+* **Calling / talking SSI** - calling party or currently signalled talker when available.
+* **Service** - speech or circuit-mode data service indicated by call control.
+* **Mode** - simplex or duplex call mode when signalled.
+* **Security** - `CLEAR`, `E2E ENCRYPTED` or `UNKNOWN`. **E2E** means end-to-end encryption; the value is taken from the visible call-control signalling.
+* **Last event** - latest decoded downlink call-control message.
+
+Call information can be incomplete when acquisition starts during an existing call, signalling is missed, the call moves to another carrier, or the relevant control resource is air-interface encrypted.
+
 ## PID / SDS MESSAGES
 
 This tab contains decoded SDS application messages. The rows remain available as session history and the table can be sorted by any column. Sorting or scrolling away from the bottom stops automatic following until the user returns to the latest rows.
@@ -51,25 +61,11 @@ This tab contains decoded SDS application messages. The rows remain available as
 
 Select **LOG** to save every decoded `D-SDS-DATA` event to a UTF-8, tab-separated text file in the application's working directory. The filename begins with `# TETRA SDS` and includes the tuned frequency and start time. The log contains the same decoded addresses, PID, raw data, position and text candidate as the table.
 
-## VOICE CALLS
-
-This tab derives call events from visible downlink **CMCE** (Circuit Mode Control Entity) signalling. It indicates that a call is being established, is active or has ended; it does not decode or play the speech.
-
-* **State** - `SETUP`, `ACTIVE` or `ENDED`.
-* **Activity** - observed transmitter state such as `TRANSMITTING`, `OTHER TALKER`, `QUEUED`, `IDLE`, `WAIT` or `INTERRUPTED`.
-* **Call ID** - signalling identifier used to join events belonging to the same call.
-* **Called SSI / address** - called group, subscriber or other destination address.
-* **Calling / talking SSI** - calling party or currently signalled talker when available.
-* **Service** - speech or circuit-mode data service indicated by call control.
-* **Mode** - simplex or duplex call mode when signalled.
-* **Security** - `CLEAR`, `E2E ENCRYPTED` or `UNKNOWN`. **E2E** means end-to-end encryption; the value is taken from the visible call-control signalling.
-* **Last event** - latest decoded downlink call-control message.
-
-Call information can be incomplete when acquisition starts during an existing call, signalling is missed, the call moves to another carrier, or the relevant control resource is air-interface encrypted.
-
 ## CELL DETAILS
 
 The **CELL DETAILS** window retains parameters learned from complete, CRC-verified clear broadcasts, so a value does not disappear merely because it was absent from the newest burst.
+
+<img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/TETRA_analyzer_2.jpg">
 
 ### CELL
 
@@ -96,6 +92,8 @@ Not every broadcast includes every optional neighbour field. Empty values theref
 
 The **PID 209 BOARDS** window groups recognized PID 209 passenger-information updates by destination SSI. PID 209 is treated as a proprietary observed format rather than a universal TETRA standard payload.
 
+<img src="https://github.com/voxo22/hackrf-spectrum-analyzer/blob/master/docs/images/TETRA_analyzer_3.jpg">
+
 The table keeps the latest state for each board and shows reception/change times, raw identifiers, time values, changes and the original PID 209 bytes. **Updates** counts all accepted messages, while **content changes** counts changes of the interpreted board contents. Click a heading to sort; the chosen column order, widths and sorting are retained by the application.
 
 ### Optional mapping file
@@ -108,13 +106,13 @@ Place the file in the application's working directory, normally the directory fr
 
 ```text
 # Board destination SSI; stop; direction
-BOARD;3015432;Americké námestie;Rača
+BOARD;3015432;Times Square;Brooklyn
 
 # PID 209 Field A in hexadecimal; displayed line
 LINE;001E;3
 
 # PID 209 Field B in hexadecimal; displayed destination
-DESTINATION;07DA;Rača
+DESTINATION;07DA;Strawberry Ln.
 ```
 
 The supported records are:
@@ -134,4 +132,3 @@ After editing the file, click **RELOAD MAPPINGS** in the PID 209 window. The dec
 * Encrypted MAC resources cannot expose the protected message contents.
 * Neighbour and service fields depend on what the monitored cell actually broadcasts.
 * PID 194 and PID 209 application layouts are proprietary observations and may differ in another network.
-
