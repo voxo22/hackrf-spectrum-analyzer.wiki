@@ -24,6 +24,7 @@
     * [DVB-T analyzer](Signal-analyzer-DVB-T)
     * [DVB-T2 analyzer](Signal-analyzer-DVB-T2)
     * [ISM 868 analyzer](Signal-analyzer-ISM-868)
+    * [TETRA downlink analyzer](Signal-analyzer-TETRA)
     * [2G GSM downlink analyzer](Signal-analyzer-GSM)
     * [3G UMTS downlink analyzer](Signal-analyzer-UMTS)
     * [4G LTE downlink analyzer](Signal-analyzer-LTE)

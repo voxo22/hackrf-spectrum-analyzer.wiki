@@ -10,6 +10,7 @@ The analyzer itself does not use context help inside the application. The indivi
 * [DVB-T analyzer](Signal-analyzer-DVB-T) - DVB-T OFDM synchronization, TPS and constellation.
 * [DVB-T2 analyzer](Signal-analyzer-DVB-T2) - DVB-T2 P1/L1 signalling and PLP parameters.
 * [ISM 868 analyzer](Signal-analyzer-ISM-868) - wide-band SRD discovery and Wireless M-Bus, LoRa and sensor decoding.
+* [TETRA downlink analyzer](Signal-analyzer-TETRA) - TETRA cell information, SDS/PID messages, call-control events and PID 209 passenger-information boards.
 * [GSM 2G downlink analyzer](Signal-analyzer-GSM) - GSM FCCH/SCH/BCCH acquisition, cell information and paging observations.
 * [UMTS 3G downlink analyzer](Signal-analyzer-UMTS) - UMTS CPICH/BCH/SIB/PCH acquisition and code-domain load estimate.
 * [LTE 4G downlink analyzer](Signal-analyzer-LTE) - LTE cell search, MIB/SIB decoding and air-load estimate.
